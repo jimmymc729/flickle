@@ -2908,6 +2908,60 @@
     "posterPath": "/bI6iauRIdIHQMrKTa34Vn6UuGre.jpg"
   },
   {
+    "title": "72 Hours",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Comedy",
+      "Crime"
+    ],
+    "director": "Tim Story",
+    "cast": [
+      "Kevin Hart",
+      "Marcello Hernández",
+      "Mason Gooding",
+      "Kam Patterson",
+      "Ben Marshall"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 949838,
+    "posterPath": ""
+  },
+  {
+    "title": "731",
+    "year": 2025,
+    "runtime": 125,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "director": "Zhao Linshan",
+    "cast": [
+      "Jiang Wu",
+      "Wang Zhiwen",
+      "Li Naiwen",
+      "Sun Qian",
+      "Joyce Feng"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "HY Media",
+    "boxOffice": 274090081,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1321624,
+    "posterPath": ""
+  },
+  {
     "title": "7500",
     "year": 2019,
     "runtime": 94,
@@ -3448,6 +3502,34 @@
     "popularity": 4.4038,
     "tmdbId": 11471,
     "posterPath": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg"
+  },
+  {
+    "title": "A Big Bold Beautiful Journey",
+    "year": 2025,
+    "runtime": 109,
+    "genres": [
+      "Romance",
+      "Fantasy",
+      "Drama"
+    ],
+    "director": "Kogonada",
+    "cast": [
+      "Colin Farrell",
+      "Margot Robbie",
+      "Kevin Kline",
+      "Phoebe Waller-Bridge",
+      "Lily Rabe"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Sony Pictures",
+    "boxOffice": 22393413,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1241921,
+    "posterPath": ""
   },
   {
     "title": "A Bigger Splash",
@@ -8192,6 +8274,32 @@
     "posterPath": "/mTSBjTriWuvYp27dsTWF9hs25HB.jpg"
   },
   {
+    "title": "After the Hunt",
+    "year": 2025,
+    "runtime": 139,
+    "genres": [
+      "Drama"
+    ],
+    "director": "Luca Guadagnino",
+    "cast": [
+      "Julia Roberts",
+      "Ayo Edebiri",
+      "Andrew Garfield",
+      "Michael Stuhlbarg",
+      "Chloë Sevigny"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 9426825,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1265063,
+    "posterPath": ""
+  },
+  {
     "title": "After the Sunset",
     "year": 2004,
     "runtime": 97,
@@ -10103,6 +10211,36 @@
     "popularity": 0.6633,
     "tmdbId": 364137,
     "posterPath": "/aPYtRdJwt85OgZIUBZ5tHgmfyCO.jpg"
+  },
+  {
+    "title": "All Wishes Come True!",
+    "year": 2026,
+    "runtime": 143,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Crime"
+    ],
+    "director": "Mu Zhengyang",
+    "cast": [
+      "Chen Hao",
+      "Li Shaozhe",
+      "Lidong",
+      "Huang Guo",
+      "Dong Tianyi"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Pearl Studio",
+    "boxOffice": 307784556,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1633056,
+    "posterPath": ""
   },
   {
     "title": "All Your Faces",
@@ -16432,6 +16570,35 @@
     "posterPath": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
   },
   {
+    "title": "Avatar Aang: The Last Airbender",
+    "year": 2026,
+    "runtime": 99,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "director": "Lauren Montgomery",
+    "cast": [
+      "Eric Nam",
+      "Dave Bautista",
+      "Jessica Matten",
+      "Román Zaragoza",
+      "Steven Yeun"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Avatar: The Last Airbender",
+    "studio": "Paramount+",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 980431,
+    "posterPath": ""
+  },
+  {
     "title": "Avatar: Fire and Ash",
     "year": 2025,
     "runtime": 198,
@@ -17393,6 +17560,34 @@
     "posterPath": "/bymJtYNIdiAiBR1LRetaJXbfryc.jpg"
   },
   {
+    "title": "Backrooms",
+    "year": 2026,
+    "runtime": 111,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "director": "Kane Parsons",
+    "cast": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve",
+      "Finn Bennett",
+      "Lukita Maxwell",
+      "Mark Duplass"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "A24",
+    "boxOffice": 400383733,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1083381,
+    "posterPath": ""
+  },
+  {
     "title": "Bacurau",
     "year": 2019,
     "runtime": 131,
@@ -18157,6 +18352,33 @@
     "popularity": 3.3387,
     "tmdbId": 517093,
     "posterPath": "/okiB4NUriKKbGjAtVSzveicPTtu.jpg"
+  },
+  {
+    "title": "Ballad of a Small Player",
+    "year": 2025,
+    "runtime": 101,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Edward Berger",
+    "cast": [
+      "Colin Farrell",
+      "Fala Chen",
+      "Tilda Swinton",
+      "Deanie Ip",
+      "Alex Jennings"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1272166,
+    "posterPath": ""
   },
   {
     "title": "Ballerina",
@@ -24809,6 +25031,33 @@
     "posterPath": "/yclY3zyzrL1MS9b6Eygs9ks0ZTY.jpg"
   },
   {
+    "title": "Blades of the Guardians",
+    "year": 2026,
+    "runtime": 126,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "director": "Yuen Woo-ping",
+    "cast": [
+      "Wu Jing",
+      "Nicholas Tse Ting-fung",
+      "Chen Lijun",
+      "Yu Shi",
+      "Sun Yizhou"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Beijing Dengfeng International Culture",
+    "boxOffice": 215363913,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1305781,
+    "posterPath": ""
+  },
+  {
     "title": "Blair Witch",
     "year": 2016,
     "runtime": 89,
@@ -25823,6 +26072,33 @@
     "popularity": 5.2232,
     "tmdbId": 115290,
     "posterPath": "/ptsBY9Aqo4Mn0V1krI5s8WfFxzW.jpg"
+  },
+  {
+    "title": "Blue Moon",
+    "year": 2025,
+    "runtime": 101,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "director": "Richard Linklater",
+    "cast": [
+      "Ethan Hawke",
+      "Bobby Cannavale",
+      "Andrew Scott",
+      "Margaret Qualley",
+      "Patrick Kennedy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Sony Pictures Classics",
+    "boxOffice": 3569263,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1299655,
+    "posterPath": ""
   },
   {
     "title": "Blue Ruin",
@@ -34857,6 +35133,34 @@
     "posterPath": "/6iHYLipwEyZUPNO8MM3l1yHDaFE.jpg"
   },
   {
+    "title": "Clayface",
+    "year": 2026,
+    "runtime": 109,
+    "genres": [
+      "Horror",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "director": "James Watkins",
+    "cast": [
+      "Tom Rhys Harries",
+      "Naomi Ackie",
+      "Eddie Marsan",
+      "Max Minghella",
+      "David Dencik"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "DC Universe",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 138122704,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1400940,
+    "posterPath": ""
+  },
+  {
     "title": "Cleaner",
     "year": 2007,
     "runtime": 88,
@@ -36338,6 +36642,34 @@
     "popularity": 3.1985,
     "tmdbId": 318781,
     "posterPath": "/p7oGFkMGaQR27R1olN9RoMzg4vS.jpg"
+  },
+  {
+    "title": "Colony",
+    "year": 2026,
+    "runtime": 123,
+    "genres": [
+      "Horror",
+      "Action",
+      "Science Fiction"
+    ],
+    "director": "Yeon Sang-ho",
+    "cast": [
+      "Gianna Jun",
+      "Koo Kyo-hwan",
+      "Ji Chang-wook",
+      "Shin Hyun-been",
+      "Kim Shin-rock"
+    ],
+    "country": "South Korea",
+    "language": "Korean",
+    "franchise": "",
+    "studio": "Showbox",
+    "boxOffice": 53205193,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1375646,
+    "posterPath": ""
   },
   {
     "title": "Color of Night",
@@ -37979,6 +38311,35 @@
     "popularity": 6.6955,
     "tmdbId": 6282,
     "posterPath": "/xYM0laKrEqjiRSQNvqRrXPXN3iL.jpg"
+  },
+  {
+    "title": "Coyote vs. Acme",
+    "year": 2026,
+    "runtime": 103,
+    "genres": [
+      "Comedy",
+      "Adventure",
+      "Family",
+      "Animation"
+    ],
+    "director": "Dave Green",
+    "cast": [
+      "Will Forte",
+      "Lana Condor",
+      "John Cena",
+      "Tone Bell",
+      "Martha Kelly"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Looney Tunes",
+    "studio": "Ketchup Entertainment",
+    "boxOffice": 101425074,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1204680,
+    "posterPath": ""
   },
   {
     "title": "Cradle 2 the Grave",
@@ -40798,6 +41159,36 @@
     "posterPath": "/wIUuf1NFchdCJe833JBTiSMzqfv.jpg"
   },
   {
+    "title": "David",
+    "year": 2025,
+    "runtime": 109,
+    "genres": [
+      "Animation",
+      "Family",
+      "Drama",
+      "History",
+      "Adventure"
+    ],
+    "director": "Brent Dawes",
+    "cast": [
+      "Brandon Engman",
+      "Brian Stivale",
+      "Shahar Taboch",
+      "Aaron Tavaler",
+      "Hector"
+    ],
+    "country": "South Africa",
+    "language": "English",
+    "franchise": "",
+    "studio": "Angel Studios",
+    "boxOffice": 91117515,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1167307,
+    "posterPath": ""
+  },
+  {
     "title": "Dawn of the Dead",
     "year": 1978,
     "runtime": 127,
@@ -41534,6 +41925,34 @@
     "posterPath": "/raKPvj9Jw1f5KuEXa1xi3pa2omW.jpg"
   },
   {
+    "title": "Dead to Rights",
+    "year": 2025,
+    "runtime": 137,
+    "genres": [
+      "War",
+      "Drama",
+      "History"
+    ],
+    "director": "Shen Ao",
+    "cast": [
+      "Liu Haoran",
+      "Wang Chuanjun",
+      "Gao Ye",
+      "Wang Xiao",
+      "Zhou You"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "China Film Group",
+    "boxOffice": 422789550,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1500536,
+    "posterPath": ""
+  },
+  {
     "title": "Deadfall",
     "year": 2012,
     "runtime": 95,
@@ -41724,6 +42143,33 @@
     "popularity": 4.3861,
     "tmdbId": 22971,
     "posterPath": "/2lAPv2jQ5eh54l4EttA9wjDljED.jpg"
+  },
+  {
+    "title": "Dear You",
+    "year": 2026,
+    "runtime": 118,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "Lan Hongchun",
+    "cast": [
+      "Li Sitong",
+      "Wang Yantong",
+      "Wu Shaoqing",
+      "Zheng Runqi",
+      "Fang Peisong"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Damai Entertainment",
+    "boxOffice": 291062166,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1671548,
+    "posterPath": ""
   },
   {
     "title": "Dear Zachary: A Letter to a Son About His Father",
@@ -43842,6 +44288,62 @@
     "posterPath": "/qNMjRNrIzvljInNLf3aLYZI3Ih4.jpg"
   },
   {
+    "title": "Dhurandhar",
+    "year": 2025,
+    "runtime": 214,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "director": "Aditya Dhar",
+    "cast": [
+      "Ranveer Singh",
+      "Akshaye Khanna",
+      "R. Madhavan",
+      "Arjun Rampal",
+      "Sanjay Dutt"
+    ],
+    "country": "India",
+    "language": "Hindi",
+    "franchise": "Dhurandhar",
+    "studio": "Jio Studios",
+    "boxOffice": 137246897,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1291608,
+    "posterPath": ""
+  },
+  {
+    "title": "Dhurandhar: The Revenge",
+    "year": 2026,
+    "runtime": 235,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "director": "Aditya Dhar",
+    "cast": [
+      "Ranveer Singh",
+      "Arjun Rampal",
+      "Rakesh Bedi",
+      "R. Madhavan",
+      "Manav Gohil"
+    ],
+    "country": "India",
+    "language": "Hindi",
+    "franchise": "Dhurandhar",
+    "studio": "Jio Studios",
+    "boxOffice": 152900759,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1582770,
+    "posterPath": ""
+  },
+  {
     "title": "Diabolik",
     "year": 2021,
     "runtime": 133,
@@ -44360,6 +44862,34 @@
     "posterPath": "/kajpShbFhOdpl6yCrLezMrr9tB4.jpg"
   },
   {
+    "title": "Digger",
+    "year": 2026,
+    "runtime": 129,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Science Fiction"
+    ],
+    "director": "Alejandro G. Iñárritu",
+    "cast": [
+      "Tom Cruise",
+      "Riz Ahmed",
+      "John Goodman",
+      "Sandra Hüller",
+      "Michael Stuhlbarg"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 51250116,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1248832,
+    "posterPath": ""
+  },
+  {
     "title": "Dikkenek",
     "year": 2006,
     "runtime": 84,
@@ -44630,6 +45160,33 @@
     "popularity": 3.1221,
     "tmdbId": 8984,
     "posterPath": "/dnA4QkIZZCF9wRtF8HHxWwUXVMf.jpg"
+  },
+  {
+    "title": "Disclosure Day",
+    "year": 2026,
+    "runtime": 146,
+    "genres": [
+      "Science Fiction",
+      "Thriller"
+    ],
+    "director": "Steven Spielberg",
+    "cast": [
+      "Emily Blunt",
+      "Josh O'Connor",
+      "Colin Firth",
+      "Eve Hewson",
+      "Colman Domingo"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 247798467,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1275779,
+    "posterPath": ""
   },
   {
     "title": "Disconnect",
@@ -46879,6 +47436,33 @@
     "popularity": 3.2594,
     "tmdbId": 820446,
     "posterPath": "/r5n4CLoIjUcnT3shWDi6MHdJ25a.jpg"
+  },
+  {
+    "title": "Downton Abbey: The Grand Finale",
+    "year": 2025,
+    "runtime": 123,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Simon Curtis",
+    "cast": [
+      "Michelle Dockery",
+      "Hugh Bonneville",
+      "Elizabeth McGovern",
+      "Phyllis Logan",
+      "Jim Carter"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "Downton Abbey",
+    "studio": "Focus Features",
+    "boxOffice": 103546113,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1289936,
+    "posterPath": ""
   },
   {
     "title": "Dr. Dolittle 2",
@@ -49214,6 +49798,33 @@
     "posterPath": "/gjR5zUeMGV6UNqtI0OuzqrLQcjU.jpg"
   },
   {
+    "title": "Ebenezer",
+    "year": 2026,
+    "runtime": 115,
+    "genres": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "director": "Ti West",
+    "cast": [
+      "Johnny Depp",
+      "Rupert Grint",
+      "Daisy Ridley",
+      "Ian McKellen",
+      "Andrea Riseborough"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Paramount Pictures",
+    "boxOffice": 141143846,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1567605,
+    "posterPath": ""
+  },
+  {
     "title": "Ed Wood",
     "year": 1994,
     "runtime": 127,
@@ -50123,6 +50734,33 @@
     "posterPath": "/7AyNzwSEpJEG1gBdgwRfXi1cjs8.jpg"
   },
   {
+    "title": "Ella McCay",
+    "year": 2025,
+    "runtime": 115,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "James L. Brooks",
+    "cast": [
+      "Emma Mackey",
+      "Jamie Lee Curtis",
+      "Jack Lowden",
+      "Kumail Nanjiani",
+      "Spike Fearn"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "20th Century Studios",
+    "boxOffice": 4546837,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1206008,
+    "posterPath": ""
+  },
+  {
     "title": "Elle",
     "year": 2016,
     "runtime": 131,
@@ -50975,6 +51613,34 @@
     "popularity": 5.8677,
     "tmdbId": 829280,
     "posterPath": "/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg"
+  },
+  {
+    "title": "Enola Holmes 3",
+    "year": 2026,
+    "runtime": 109,
+    "genres": [
+      "Adventure",
+      "Crime",
+      "Mystery"
+    ],
+    "director": "Philip Barantini",
+    "cast": [
+      "Millie Bobby Brown",
+      "Henry Cavill",
+      "Helena Bonham Carter",
+      "Louis Partridge",
+      "Himesh Patel"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "Enola Holmes",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1202033,
+    "posterPath": ""
   },
   {
     "title": "Enough",
@@ -52482,6 +53148,32 @@
     "popularity": 11.7619,
     "tmdbId": 109428,
     "posterPath": "/1gDV0Lm9y8ufIKzyf0h0GBgb9Zj.jpg"
+  },
+  {
+    "title": "Evil Dead Burn",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+      "Horror"
+    ],
+    "director": "Sébastien Vaniček",
+    "cast": [
+      "Souheila Yacoub",
+      "Tandi Wright",
+      "Hunter Doohan",
+      "Luciane Buchanan",
+      "Erroll Shand"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Evil Dead",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 72409615,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1212763,
+    "posterPath": ""
   },
   {
     "title": "Evil Dead II",
@@ -57578,6 +58270,33 @@
     "posterPath": "/uJcxUKIy2GXDODT2pDl0q9XvByq.jpg"
   },
   {
+    "title": "Focker In-Law",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "director": "John Hamburg",
+    "cast": [
+      "Ben Stiller",
+      "Robert De Niro",
+      "Ariana Grande",
+      "Skyler Gisondo",
+      "Teri Polo"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Meet the Parents",
+    "studio": "Universal Pictures",
+    "boxOffice": 112146230,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1400336,
+    "posterPath": ""
+  },
+  {
     "title": "Focus",
     "year": 2015,
     "runtime": 105,
@@ -58092,6 +58811,36 @@
     "popularity": 4.8796,
     "tmdbId": 488623,
     "posterPath": "/cBgj41y1RvmW1zJCEX0uNWL0UjW.jpg"
+  },
+  {
+    "title": "Forgotten Island",
+    "year": 2026,
+    "runtime": 109,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "director": "Joel Crawford",
+    "cast": [
+      "H.E.R.",
+      "Liza Soberano",
+      "Dave Franco",
+      "Jenny Slate",
+      "Manny Jacinto"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "DreamWorks Animation",
+    "boxOffice": 80102519,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1465063,
+    "posterPath": ""
   },
   {
     "title": "Forrest Gump",
@@ -60864,6 +61613,36 @@
     "posterPath": "/wv6oWAleCJZUk5htrGg413t3GCy.jpg"
   },
   {
+    "title": "Gabby's Dollhouse: The Movie",
+    "year": 2025,
+    "runtime": 98,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "director": "Ryan Crego",
+    "cast": [
+      "Laila Lockhart Kraner",
+      "Gloria Estefan",
+      "Kristen Wiig",
+      "Logan Bailey",
+      "Eduardo Franco"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "DreamWorks Animation",
+    "boxOffice": 80842553,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1280282,
+    "posterPath": ""
+  },
+  {
     "title": "Gabriel's Inferno",
     "year": 2020,
     "runtime": 122,
@@ -63450,6 +64229,34 @@
     "posterPath": "/2E2WTX0TJEflAged6kzErwqX1kt.jpg"
   },
   {
+    "title": "Godzilla Minus Zero",
+    "year": 2026,
+    "runtime": 135,
+    "genres": [
+      "Science Fiction",
+      "Horror",
+      "Action"
+    ],
+    "director": "Takashi Yamazaki",
+    "cast": [
+      "Ryunosuke Kamiki",
+      "Minami Hamabe",
+      "Hidetaka Yoshioka",
+      "Min Tanaka",
+      "Masami Nagasawa"
+    ],
+    "country": "Japan",
+    "language": "Japanese",
+    "franchise": "Godzilla",
+    "studio": "Toho",
+    "boxOffice": 123007178,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1381071,
+    "posterPath": ""
+  },
+  {
     "title": "Godzilla vs. Kong",
     "year": 2021,
     "runtime": 114,
@@ -64160,6 +64967,35 @@
     "popularity": 5.6609,
     "tmdbId": 758330,
     "posterPath": "/dxxOmTq4LgQxiyU4rW53qdj9FoN.jpg"
+  },
+  {
+    "title": "Good Luck, Have Fun, Don't Die",
+    "year": 2026,
+    "runtime": 134,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "director": "Gore Verbinski",
+    "cast": [
+      "Sam Rockwell",
+      "Juno Temple",
+      "Haley Lu Richardson",
+      "Michael Peña",
+      "Zazie Beetz"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Briarcliff Entertainment",
+    "boxOffice": 9755038,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1119449,
+    "posterPath": ""
   },
   {
     "title": "Good Morning, Vietnam",
@@ -68430,6 +69266,33 @@
     "posterPath": "/vB8o2p4ETnrfiWEgVxHmHWP9yRl.jpg"
   },
   {
+    "title": "Heart of the Beast",
+    "year": 2026,
+    "runtime": 102,
+    "genres": [
+      "Adventure",
+      "Thriller"
+    ],
+    "director": "David Ayer",
+    "cast": [
+      "Brad Pitt",
+      "J.K. Simmons",
+      "Anna Lambe",
+      "Justin Melnick",
+      "Shaun DeZern"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Paramount Pictures",
+    "boxOffice": 195634101,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1263337,
+    "posterPath": ""
+  },
+  {
     "title": "Heartbeats",
     "year": 2010,
     "runtime": 97,
@@ -69523,6 +70386,36 @@
     "posterPath": "/dD03azf3h1hUHVzVkkqJs96Kkay.jpg"
   },
   {
+    "title": "Hexed",
+    "year": 2026,
+    "runtime": 103,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Family",
+      "Comedy"
+    ],
+    "director": "Jason Hand",
+    "cast": [
+      "Hailee Steinfeld",
+      "Rashida Jones",
+      "Jodie Foster",
+      "Walton Goggins",
+      "Henry Winkler"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Walt Disney Pictures",
+    "boxOffice": 108812682,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1538497,
+    "posterPath": ""
+  },
+  {
     "title": "Hibernatus",
     "year": 1969,
     "runtime": 82,
@@ -70020,6 +70913,33 @@
     "posterPath": "/47aaJXO87scDABLUT7vg2bHsdrF.jpg"
   },
   {
+    "title": "Highest 2 Lowest",
+    "year": 2025,
+    "runtime": 133,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Spike Lee",
+    "cast": [
+      "Denzel Washington",
+      "Jeffrey Wright",
+      "Ilfenesh Hadera",
+      "A$AP Rocky",
+      "John Douglas Thompson"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Apple Studios",
+    "boxOffice": 1500000,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1242434,
+    "posterPath": ""
+  },
+  {
     "title": "Highlander",
     "year": 1986,
     "runtime": 116,
@@ -70072,6 +70992,34 @@
     "popularity": 1.9947,
     "tmdbId": 592984,
     "posterPath": "/aA0D6DKIfLtXYNy94Qq2IW5NiGR.jpg"
+  },
+  {
+    "title": "HIM",
+    "year": 2025,
+    "runtime": 96,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "Justin Tipping",
+    "cast": [
+      "Tyriq Withers",
+      "Marlon Wayans",
+      "Julia Fox",
+      "Tim Heidecker",
+      "Jim Jefferies"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 27834512,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 986097,
+    "posterPath": ""
   },
   {
     "title": "Hiroshima Mon Amour",
@@ -71443,6 +72391,34 @@
     "popularity": 9.449,
     "tmdbId": 255709,
     "posterPath": "/x9yjkm9gIz5qI5fJMUTfBnWiB2o.jpg"
+  },
+  {
+    "title": "Hope",
+    "year": 2026,
+    "runtime": 157,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Action"
+    ],
+    "director": "Na Hong-jin",
+    "cast": [
+      "Hwang Jung-min",
+      "Zo In-sung",
+      "Hoyeon",
+      "Alicia Vikander",
+      "Michael Fassbender"
+    ],
+    "country": "South Korea",
+    "language": "Korean",
+    "franchise": "",
+    "studio": "Plus M Entertainment",
+    "boxOffice": 50945408,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1058424,
+    "posterPath": ""
   },
   {
     "title": "Hope Springs",
@@ -73004,6 +73980,34 @@
     "posterPath": "/8Xd1mO861aK2OirTbxZrODNhihW.jpg"
   },
   {
+    "title": "How to Make a Killing",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Comedy",
+      "Thriller",
+      "Crime"
+    ],
+    "director": "John Patton Ford",
+    "cast": [
+      "Glen Powell",
+      "Margaret Qualley",
+      "Jessica Henwick",
+      "Bill Camp",
+      "Zach Woods"
+    ],
+    "country": "France",
+    "language": "English",
+    "franchise": "",
+    "studio": "StudioCanal",
+    "boxOffice": 21655441,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 467905,
+    "posterPath": ""
+  },
+  {
     "title": "How to Marry a Millionaire",
     "year": 1953,
     "runtime": 96,
@@ -73029,6 +74033,34 @@
     "popularity": 1.5681,
     "tmdbId": 10297,
     "posterPath": "/dFwefYyEOOZaWVn15xGY6CbYYJ2.jpg"
+  },
+  {
+    "title": "How to Rob a Bank",
+    "year": 2026,
+    "runtime": 126,
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "director": "David Leitch",
+    "cast": [
+      "Nicholas Hoult",
+      "Zoë Kravitz",
+      "Pete Davidson",
+      "John C. Reilly",
+      "Anna Sawai"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 19464230,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1437511,
+    "posterPath": ""
   },
   {
     "title": "How to Steal a Million",
@@ -74320,6 +75352,34 @@
     "posterPath": "/z5dXCywyo8zEPNDkeQY7nbvkrz8.jpg"
   },
   {
+    "title": "I Love Boosters",
+    "year": 2026,
+    "runtime": 113,
+    "genres": [
+      "Comedy",
+      "Science Fiction",
+      "Crime"
+    ],
+    "director": "Boots Riley",
+    "cast": [
+      "Keke Palmer",
+      "Naomi Ackie",
+      "Taylour Paige",
+      "Poppy Liu",
+      "Eiza González"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Neon",
+    "boxOffice": 10091159,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1227877,
+    "posterPath": ""
+  },
+  {
     "title": "I Love You Phillip Morris",
     "year": 2010,
     "runtime": 98,
@@ -74454,6 +75514,33 @@
     "popularity": 2.8035,
     "tmdbId": 244267,
     "posterPath": "/2P31jhd1dWUAPD8dmnSrwkQ8CNN.jpg"
+  },
+  {
+    "title": "I Play Rocky",
+    "year": 2026,
+    "runtime": 129,
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "director": "Peter Farrelly",
+    "cast": [
+      "Anthony Ippolito",
+      "AnnaSophia Robb",
+      "P.J. Byrne",
+      "Toby Kebbell",
+      "Jay Duplass"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 50010357,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1286656,
+    "posterPath": ""
   },
   {
     "title": "I Saw the Devil",
@@ -78097,6 +79184,33 @@
     "posterPath": "/iDdGfdNvY1EX0uDdA4Ru77fwMfc.jpg"
   },
   {
+    "title": "Insidious: Out of the Further",
+    "year": 2026,
+    "runtime": 106,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Jacob Chase",
+    "cast": [
+      "Amelia Eve",
+      "Island Austin",
+      "Brandon Perea",
+      "Lin Shaye",
+      "Maisie Richardson-Sellers"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Insidious",
+    "studio": "Sony Pictures",
+    "boxOffice": 171758527,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1291595,
+    "posterPath": ""
+  },
+  {
     "title": "Insidious: The Last Key",
     "year": 2018,
     "runtime": 103,
@@ -79059,6 +80173,34 @@
     "posterPath": "/v4Bb70dpIIQoEnZAHnm3nzCPauU.jpg"
   },
   {
+    "title": "Iron Lung",
+    "year": 2026,
+    "runtime": 125,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "director": "Mark Fischbach",
+    "cast": [
+      "Mark Fischbach",
+      "Caroline Kaplan",
+      "Troy Baker",
+      "Elsie Lovelock",
+      "Elle LaMont"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Markiplier Studios",
+    "boxOffice": 50036487,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1116201,
+    "posterPath": ""
+  },
+  {
     "title": "Iron Man",
     "year": 2008,
     "runtime": 126,
@@ -79308,6 +80450,34 @@
     "popularity": 30.5204,
     "tmdbId": 979,
     "posterPath": "/rxeDxo8FvZpLu6iplNpxdtAVnfu.jpg"
+  },
+  {
+    "title": "Is This Thing On?",
+    "year": 2025,
+    "runtime": 121,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Bradley Cooper",
+    "cast": [
+      "Will Arnett",
+      "Laura Dern",
+      "Andra Day",
+      "Bradley Cooper",
+      "Christine Ebersole"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Searchlight Pictures",
+    "boxOffice": 10134166,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1140498,
+    "posterPath": ""
   },
   {
     "title": "Isi & Ossi",
@@ -80357,6 +81527,34 @@
     "posterPath": "/dDSMzBEaM0LYSy9Muo0zsCo77Vh.jpg"
   },
   {
+    "title": "Jackass: Best and Last",
+    "year": 2026,
+    "runtime": 95,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Documentary"
+    ],
+    "director": "Jeff Tremaine",
+    "cast": [
+      "Johnny Knoxville",
+      "Steve-O",
+      "Chris Pontius",
+      "Jason 'Wee Man' Acuña",
+      "Preston Lacy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Jackass",
+    "studio": "Paramount Pictures",
+    "boxOffice": 27830990,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1612018,
+    "posterPath": ""
+  },
+  {
     "title": "Jackass: The Movie",
     "year": 2002,
     "runtime": 85,
@@ -80850,6 +82048,33 @@
     "popularity": 2.6846,
     "tmdbId": 2294,
     "posterPath": "/aEsAdMAhwKYFgnHHxMOknktQYKK.jpg"
+  },
+  {
+    "title": "Jay Kelly",
+    "year": 2025,
+    "runtime": 132,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "Noah Baumbach",
+    "cast": [
+      "George Clooney",
+      "Adam Sandler",
+      "Laura Dern",
+      "Stacy Keach",
+      "Billy Crudup"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1069905,
+    "posterPath": ""
   },
   {
     "title": "JCVD",
@@ -85725,6 +86950,33 @@
     "posterPath": "/25h5I3E3ydhazsPDnscWHivq5pn.jpg"
   },
   {
+    "title": "Klara and the Sun",
+    "year": 2026,
+    "runtime": 116,
+    "genres": [
+      "Science Fiction",
+      "Drama"
+    ],
+    "director": "Taika Waititi",
+    "cast": [
+      "Jenna Ortega",
+      "Amy Adams",
+      "Mia Tharia",
+      "Aran Murphy",
+      "Steve Buscemi"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Sony Pictures",
+    "boxOffice": 1691141,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 858035,
+    "posterPath": ""
+  },
+  {
     "title": "Klaus",
     "year": 2019,
     "runtime": 97,
@@ -86030,6 +87282,32 @@
     "popularity": 7.2116,
     "tmdbId": 13811,
     "posterPath": "/OG0mxQt4YaNIWiz8EKJSHe9lPh.jpg"
+  },
+  {
+    "title": "Kokuho",
+    "year": 2025,
+    "runtime": 174,
+    "genres": [
+      "Drama"
+    ],
+    "director": "Sang-il Lee",
+    "cast": [
+      "Ryo Yoshizawa",
+      "Ryusei Yokohama",
+      "Ken Watanabe",
+      "Mitsuki Takahata",
+      "Shinobu Terajima"
+    ],
+    "country": "Japan",
+    "language": "Japanese",
+    "franchise": "",
+    "studio": "Toho",
+    "boxOffice": 134555814,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1379266,
+    "posterPath": ""
   },
   {
     "title": "Kon-Tiki",
@@ -86502,6 +87780,34 @@
     "popularity": 25.5954,
     "tmdbId": 1011985,
     "posterPath": "/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg"
+  },
+  {
+    "title": "Kung Fu Soccer",
+    "year": 2026,
+    "runtime": 106,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "director": "Stephen Chow",
+    "cast": [
+      "Zhang Xiaofei",
+      "Dilraba Dilmurat",
+      "Zhang Yixing",
+      "Carina Lau",
+      "Hu Yu'an"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Maoyan",
+    "boxOffice": 352088024,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1491920,
+    "posterPath": ""
   },
   {
     "title": "Kung Fury",
@@ -88801,6 +90107,33 @@
     "popularity": 3.488,
     "tmdbId": 832964,
     "posterPath": "/zdNWyuim8gpJHe1LtKaDrs43dWz.jpg"
+  },
+  {
+    "title": "Lee Cronin's The Mummy",
+    "year": 2026,
+    "runtime": 133,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "director": "Lee Cronin",
+    "cast": [
+      "Jack Reynor",
+      "Laia Costa",
+      "May Calamawy",
+      "Natalie Grace",
+      "Shylo Molina"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 90552113,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1304313,
+    "posterPath": ""
   },
   {
     "title": "Legally Blonde",
@@ -94233,6 +95566,33 @@
     "posterPath": "/rULWuutDcN5NvtiZi4FRPzRYWSh.jpg"
   },
   {
+    "title": "Madden",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "David O. Russell",
+    "cast": [
+      "Nicolas Cage",
+      "Christian Bale",
+      "Kathryn Hahn",
+      "Sienna Miller",
+      "John Mulaney"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1131943,
+    "posterPath": ""
+  },
+  {
     "title": "Made of Honor",
     "year": 2008,
     "runtime": 101,
@@ -96740,6 +98100,34 @@
     "posterPath": "/gaUecXFd31V68yOTJPJYaB9YhAf.jpg"
   },
   {
+    "title": "Masters of the Universe",
+    "year": 2026,
+    "runtime": 141,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "director": "Travis Knight",
+    "cast": [
+      "Nicholas Galitzine",
+      "Camila Mendes",
+      "Idris Elba",
+      "Jared Leto",
+      "Alison Brie"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Masters of the Universe",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 113832251,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 454639,
+    "posterPath": ""
+  },
+  {
     "title": "Match Point",
     "year": 2005,
     "runtime": 124,
@@ -96766,6 +98154,34 @@
     "popularity": 4.2702,
     "tmdbId": 116,
     "posterPath": "/vHjEVTD8ucuwKSFOZJeyAnTZYli.jpg"
+  },
+  {
+    "title": "Matchbox the Movie",
+    "year": 2026,
+    "runtime": 127,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Adventure"
+    ],
+    "director": "Sam Hargrave",
+    "cast": [
+      "John Cena",
+      "Jessica Biel",
+      "Arturo Castro",
+      "Sam Richardson",
+      "Teyonah Parris"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Apple Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1148365,
+    "posterPath": ""
   },
   {
     "title": "Matchstick Men",
@@ -97264,6 +98680,33 @@
     "popularity": 0.7521,
     "tmdbId": 394684,
     "posterPath": "/nTF8FzV5CgiH4Qi8YrF1Ef3w63U.jpg"
+  },
+  {
+    "title": "Mayday",
+    "year": 2026,
+    "runtime": 111,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "director": "Jonathan Goldstein",
+    "cast": [
+      "Ryan Reynolds",
+      "Kenneth Branagh",
+      "Marcin Dorociński",
+      "Maria Bakalova",
+      "David Morse"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Apple Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1137844,
+    "posterPath": ""
   },
   {
     "title": "Mayhem",
@@ -98000,6 +99443,32 @@
     "popularity": 3.5684,
     "tmdbId": 62215,
     "posterPath": "/fMneszMiQuTKY8JUXrGGB5vwqJf.jpg"
+  },
+  {
+    "title": "Melania",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Documentary"
+    ],
+    "director": "Brett Ratner",
+    "cast": [
+      "Melania Trump",
+      "Donald Trump",
+      "Barron Trump",
+      "Hervé Pierre",
+      "Rania Al Abdullah"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 16661439,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1413097,
+    "posterPath": ""
   },
   {
     "title": "Memento",
@@ -99902,6 +101371,36 @@
     "posterPath": "/dr02BdCNAUPVU07aOodwPYv6HCf.jpg"
   },
   {
+    "title": "Minions & Monsters",
+    "year": 2026,
+    "runtime": 90,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "director": "Pierre Coffin",
+    "cast": [
+      "Pierre Coffin",
+      "Trey Parker",
+      "Christoph Waltz",
+      "Allison Janney",
+      "Jesse Eisenberg"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Despicable Me",
+    "studio": "Illumination",
+    "boxOffice": 531242003,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1315772,
+    "posterPath": ""
+  },
+  {
     "title": "Minions: The Rise of Gru",
     "year": 2022,
     "runtime": 87,
@@ -101084,6 +102583,35 @@
     "popularity": 3.5296,
     "tmdbId": 277834,
     "posterPath": "/9tzN8sPbyod2dsa0lwuvrwBDWra.jpg"
+  },
+  {
+    "title": "Moana",
+    "year": 2026,
+    "runtime": 115,
+    "genres": [
+      "Family",
+      "Fantasy",
+      "Comedy",
+      "Adventure"
+    ],
+    "director": "Thomas Kail",
+    "cast": [
+      "Catherine Lagaʻaia",
+      "Dwayne Johnson",
+      "Rena Owen",
+      "John Tui",
+      "Frankie Adams"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Moana",
+    "studio": "Walt Disney Pictures",
+    "boxOffice": 323932774,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1108427,
+    "posterPath": ""
   },
   {
     "title": "Moana 2",
@@ -102316,6 +103844,34 @@
     "popularity": 126.9852,
     "tmdbId": 460465,
     "posterPath": "/ybrX94xQm8lXYpZAPRmwD9iIbWP.jpg"
+  },
+  {
+    "title": "Mortal Kombat II",
+    "year": 2026,
+    "runtime": 116,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Adventure"
+    ],
+    "director": "Simon McQuoid",
+    "cast": [
+      "Karl Urban",
+      "Adeline Rudolph",
+      "Ludi Lin",
+      "Jessica McNamee",
+      "Martyn Ford"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Mortal Kombat",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 129570110,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 931285,
+    "posterPath": ""
   },
   {
     "title": "Mortal Kombat Legends: Scorpion's Revenge",
@@ -103804,6 +105360,33 @@
     "popularity": 1.9183,
     "tmdbId": 401371,
     "posterPath": "/ihGg1xndLl3MW34Km332pNkyLH7.jpg"
+  },
+  {
+    "title": "Mutiny",
+    "year": 2026,
+    "runtime": 96,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "director": "Jean-François Richet",
+    "cast": [
+      "Jason Statham",
+      "Annabelle Wallis",
+      "Roland Møller",
+      "Ramon Tikaram",
+      "Arnas Fedaravičius"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Lionsgate",
+    "boxOffice": 30642384,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1288445,
+    "posterPath": ""
   },
   {
     "title": "My Best Friend's Girl",
@@ -109582,6 +111165,33 @@
     "posterPath": "/x98L6eO7MsvNmXFy8TNza9UdsFI.jpg"
   },
   {
+    "title": "Obsession",
+    "year": 2026,
+    "runtime": 109,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Curry Barker",
+    "cast": [
+      "Michael Johnston",
+      "Inde Navarrette",
+      "Cooper Tomlinson",
+      "Megan Lawless",
+      "Andy Richter"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Focus Features",
+    "boxOffice": 524630039,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1339713,
+    "posterPath": ""
+  },
+  {
     "title": "Ocean Waves",
     "year": 1993,
     "runtime": 72,
@@ -109904,6 +111514,33 @@
     "popularity": 2.7819,
     "tmdbId": 384682,
     "posterPath": "/7r3w3cPTbNEIr1imb8zXyeIJCJe.jpg"
+  },
+  {
+    "title": "Office Romance",
+    "year": 2026,
+    "runtime": 115,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "director": "Ol Parker",
+    "cast": [
+      "Jennifer Lopez",
+      "Brett Goldstein",
+      "Betty Gilpin",
+      "Edward James Olmos",
+      "Bradley Whitford"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1358005,
+    "posterPath": ""
   },
   {
     "title": "Office Space",
@@ -110759,6 +112396,33 @@
     "posterPath": "/bsHbVPpaOfmGlcLMG20HfrPv1hg.jpg"
   },
   {
+    "title": "Once Upon a Time in the Middle East",
+    "year": 2026,
+    "runtime": 141,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "director": "Wen Muye",
+    "cast": [
+      "Shen Teng",
+      "Jiang Qiming",
+      "Omar Sherif",
+      "Sherif Sobhy",
+      "Wei Qing"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Dirty Monkeys Films Group",
+    "boxOffice": 362669175,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1391021,
+    "posterPath": ""
+  },
+  {
     "title": "Once Upon a Time in the West",
     "year": 1968,
     "runtime": 166,
@@ -111221,6 +112885,33 @@
     "popularity": 1.7576,
     "tmdbId": 661914,
     "posterPath": "/1DLUb9PTDqXMSgsD7RmiJs7ZJIx.jpg"
+  },
+  {
+    "title": "One Night Only",
+    "year": 2026,
+    "runtime": 103,
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "director": "Will Gluck",
+    "cast": [
+      "Monica Barbaro",
+      "Callum Turner",
+      "Maya Hawke",
+      "King Princess",
+      "Molly Ringwald"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 25179519,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1433367,
+    "posterPath": ""
   },
   {
     "title": "One Piece Film Red",
@@ -112410,6 +114101,32 @@
     "posterPath": "/rhv06T3gTFOShIVkQ0UipZFIyDw.jpg"
   },
   {
+    "title": "Other Mommy",
+    "year": 2026,
+    "runtime": 93,
+    "genres": [
+      "Horror"
+    ],
+    "director": "Rob Savage",
+    "cast": [
+      "Jessica Chastain",
+      "Jay Duplass",
+      "Arabella Olivia Clark",
+      "Karen Allen",
+      "Arian Moayed"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 123247123,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1400837,
+    "posterPath": ""
+  },
+  {
     "title": "Ouija: Origin of Evil",
     "year": 2016,
     "runtime": 99,
@@ -112762,6 +114479,33 @@
     "popularity": 5.4126,
     "tmdbId": 6950,
     "posterPath": "/4KymNvlWR0XF0sqX2BWRd9Z3yXR.jpg"
+  },
+  {
+    "title": "Outcome",
+    "year": 2026,
+    "runtime": 84,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "Jonah Hill",
+    "cast": [
+      "Keanu Reeves",
+      "Jonah Hill",
+      "Cameron Diaz",
+      "Matt Bomer",
+      "Susan Lucci"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Apple Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1049471,
+    "posterPath": ""
   },
   {
     "title": "Outland",
@@ -114431,6 +116175,32 @@
     "posterPath": "/7Y7NBliUme8KFqBh4MvQ1NOSDNW.jpg"
   },
   {
+    "title": "Passenger",
+    "year": 2026,
+    "runtime": 94,
+    "genres": [
+      "Horror"
+    ],
+    "director": "André Øvredal",
+    "cast": [
+      "Lou Llobell",
+      "Jacob Scipio",
+      "Joseph Lopez",
+      "Melissa Leo",
+      "Miles Fowler"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Paramount Pictures",
+    "boxOffice": 31620508,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1368314,
+    "posterPath": ""
+  },
+  {
     "title": "Passenger 57",
     "year": 1992,
     "runtime": 84,
@@ -114902,6 +116672,36 @@
     "posterPath": "/6qIEgqQWao5VcBE3jsXWOSTYZw.jpg"
   },
   {
+    "title": "PAW Patrol: The Dino Movie",
+    "year": 2026,
+    "runtime": 88,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Fantasy",
+      "Comedy"
+    ],
+    "director": "Cal Brunker",
+    "cast": [
+      "Carter Young",
+      "Mckenna Grace",
+      "Terry Crews",
+      "Meredith MacNeill",
+      "Ron Pardo"
+    ],
+    "country": "Canada",
+    "language": "English",
+    "franchise": "PAW Patrol",
+    "studio": "Paramount Pictures",
+    "boxOffice": 163294104,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1185806,
+    "posterPath": ""
+  },
+  {
     "title": "PAW Patrol: The Mighty Movie",
     "year": 2023,
     "runtime": 88,
@@ -115228,6 +117028,33 @@
     "popularity": 1.9924,
     "tmdbId": 11167,
     "posterPath": "/kM4AfLIlbcuRZ621vYjyeBFkuba.jpg"
+  },
+  {
+    "title": "Pegasus 3",
+    "year": 2026,
+    "runtime": 126,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "Han Han",
+    "cast": [
+      "Shen Teng",
+      "Yin Zheng",
+      "Johnny Huang",
+      "Zhang Benyu",
+      "Wei Xiang"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "Pegasus",
+    "studio": "Maoyan",
+    "boxOffice": 662279307,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1462229,
+    "posterPath": ""
   },
   {
     "title": "Peggy Sue Got Married",
@@ -119072,6 +120899,34 @@
     "posterPath": "/AwmToSgf2IL3aHv0QRVsR5KvChv.jpg"
   },
   {
+    "title": "Practical Magic 2",
+    "year": 2026,
+    "runtime": 130,
+    "genres": [
+      "Romance",
+      "Fantasy",
+      "Comedy"
+    ],
+    "director": "Susanne Bier",
+    "cast": [
+      "Sandra Bullock",
+      "Nicole Kidman",
+      "Dianne Wiest",
+      "Stockard Channing",
+      "Joey King"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Practical Magic",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 106090092,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1302904,
+    "posterPath": ""
+  },
+  {
     "title": "Prayers for Bobby",
     "year": 2009,
     "runtime": 89,
@@ -119813,6 +121668,34 @@
     "popularity": 4.222,
     "tmdbId": 14337,
     "posterPath": "/xEoq2WmDzpzxhkHEsmOYOg6BPg6.jpg"
+  },
+  {
+    "title": "Primetime",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Crime"
+    ],
+    "director": "Lance Oppenheim",
+    "cast": [
+      "Robert Pattinson",
+      "Merritt Wever",
+      "Skyler Gisondo",
+      "Matthew Maher",
+      "Phoebe Bridgers"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "A24",
+    "boxOffice": 65564689,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1375441,
+    "posterPath": ""
   },
   {
     "title": "Prince of Darkness",
@@ -121843,6 +123726,35 @@
     "posterPath": "/iVCrhBcpDaHGvv7CLYbK6PuXZo1.jpg"
   },
   {
+    "title": "Ramayana: Rise of a Legend",
+    "year": 2026,
+    "runtime": 195,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Drama"
+    ],
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Ranbir Kapoor",
+      "Yash",
+      "Sai Pallavi",
+      "Ravi Dubey",
+      "Arun Govil"
+    ],
+    "country": "India",
+    "language": "Hindi",
+    "franchise": "",
+    "studio": "Prime Focus Studios",
+    "boxOffice": 193761226,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 656908,
+    "posterPath": ""
+  },
+  {
     "title": "Rambo",
     "year": 2008,
     "runtime": 92,
@@ -123579,6 +125491,33 @@
     "posterPath": "/luHpMTmU1ygtEgdOTSSj0i9nd8E.jpg"
   },
   {
+    "title": "Regretting You",
+    "year": 2025,
+    "runtime": 116,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "director": "Josh Boone",
+    "cast": [
+      "Allison Williams",
+      "Mckenna Grace",
+      "Dave Franco",
+      "Mason Thames",
+      "Scott Eastwood"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Paramount Pictures",
+    "boxOffice": 90452948,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1327862,
+    "posterPath": ""
+  },
+  {
     "title": "Reign of Fire",
     "year": 2002,
     "runtime": 101,
@@ -123743,6 +125682,33 @@
     "posterPath": "/hBv5LCbWxPB8iU77dwurSGMVZ3N.jpg"
   },
   {
+    "title": "Remarkably Bright Creatures",
+    "year": 2026,
+    "runtime": 114,
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
+    "director": "Olivia Newman",
+    "cast": [
+      "Sally Field",
+      "Lewis Pullman",
+      "Colm Meaney",
+      "Alfred Molina",
+      "Joan Chen"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1330021,
+    "posterPath": ""
+  },
+  {
     "title": "Remember",
     "year": 2015,
     "runtime": 94,
@@ -123850,6 +125816,33 @@
     "popularity": 7.9929,
     "tmdbId": 10637,
     "posterPath": "/825ohvC4wZ3gCuncCaqkWeQnK8h.jpg"
+  },
+  {
+    "title": "Reminders of Him",
+    "year": 2026,
+    "runtime": 114,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "director": "Vanessa Caswill",
+    "cast": [
+      "Maika Monroe",
+      "Tyriq Withers",
+      "Rudy Pankow",
+      "Lainey Wilson",
+      "Nicholas Duvernay"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 89274418,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1367642,
+    "posterPath": ""
   },
   {
     "title": "Reminiscence",
@@ -124264,6 +126257,34 @@
     "popularity": 4.4176,
     "tmdbId": 1576,
     "posterPath": "/1UKNef590A0ZaMnxsscIcWuK1Em.jpg"
+  },
+  {
+    "title": "Resident Evil",
+    "year": 2026,
+    "runtime": 94,
+    "genres": [
+      "Horror",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "director": "Zach Cregger",
+    "cast": [
+      "Austin Abrams",
+      "Zach Cherry",
+      "Kali Reis",
+      "Paul Walter Hauser",
+      "Will Merrick"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Resident Evil",
+    "studio": "Sony Pictures",
+    "boxOffice": 402955152,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1423191,
+    "posterPath": ""
   },
   {
     "title": "Resident Evil: Afterlife",
@@ -124977,6 +126998,33 @@
     "popularity": 3.0206,
     "tmdbId": 333381,
     "posterPath": "/mBIRSvt2ebgdztuX7F7GwR0iPM0.jpg"
+  },
+  {
+    "title": "Return to Silent Hill",
+    "year": 2026,
+    "runtime": 106,
+    "genres": [
+      "Horror",
+      "Mystery"
+    ],
+    "director": "Christophe Gans",
+    "cast": [
+      "Jeremy Irvine",
+      "Hannah Emily Anderson",
+      "Ljiljana Velimirov",
+      "Giulia Pelagatti",
+      "Evie Templeton"
+    ],
+    "country": "France",
+    "language": "English",
+    "franchise": "Silent Hill",
+    "studio": "Cineverse",
+    "boxOffice": 47533175,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 680493,
+    "posterPath": ""
   },
   {
     "title": "Return to Space",
@@ -129427,6 +131475,32 @@
     "posterPath": "/peGUaf6HrX7jSi1HifX64QJb7pm.jpg"
   },
   {
+    "title": "Sarah's Oil",
+    "year": 2025,
+    "runtime": 103,
+    "genres": [
+      "Drama"
+    ],
+    "director": "Cyrus Nowrasteh",
+    "cast": [
+      "Naya Desir-Johnson",
+      "Sonequa Martin-Green",
+      "Zachary Levi",
+      "Garret Dillahunt",
+      "Bridget Regan"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 11675627,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1325678,
+    "posterPath": ""
+  },
+  {
     "title": "SAS: Red Notice",
     "year": 2021,
     "runtime": 120,
@@ -129975,6 +132049,34 @@
     "posterPath": "/VTqLdveNXxGsIAZL5I4RliTTt7.jpg"
   },
   {
+    "title": "Scare Out",
+    "year": 2026,
+    "runtime": 104,
+    "genres": [
+      "Crime",
+      "Thriller",
+      "Action"
+    ],
+    "director": "Zhang Yimou",
+    "cast": [
+      "Jackson Yee",
+      "Zhu Yilong",
+      "Song Jia",
+      "Lei Jiayin",
+      "Yang Mi"
+    ],
+    "country": "China",
+    "language": "Chinese",
+    "franchise": "",
+    "studio": "Damai Entertainment",
+    "boxOffice": 200371064,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1447971,
+    "posterPath": ""
+  },
+  {
     "title": "Scared Shrekless",
     "year": 2010,
     "runtime": 21,
@@ -130083,6 +132185,32 @@
     "popularity": 14.1085,
     "tmdbId": 4247,
     "posterPath": "/fVQFPRuw3yWXojYDJvA5EoFjUOY.jpg"
+  },
+  {
+    "title": "Scary Movie",
+    "year": 2026,
+    "runtime": 96,
+    "genres": [
+      "Comedy"
+    ],
+    "director": "Michael Tiddes",
+    "cast": [
+      "Anna Faris",
+      "Regina Hall",
+      "Marlon Wayans",
+      "Cameron Scott Roberts",
+      "Shawn Wayans"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Scary Movie",
+    "studio": "Paramount Pictures",
+    "boxOffice": 231886052,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1273221,
+    "posterPath": ""
   },
   {
     "title": "Scary Movie 2",
@@ -131864,6 +133992,33 @@
     "popularity": 6.2655,
     "tmdbId": 4584,
     "posterPath": "/cBK2yL3HqhFvIVd7lLtazWlRZPR.jpg"
+  },
+  {
+    "title": "Sense and Sensibility",
+    "year": 2026,
+    "runtime": 132,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Georgia Oakley",
+    "cast": [
+      "Daisy Edgar-Jones",
+      "Esmé Creed-Miles",
+      "Caitríona Balfe",
+      "George MacKay",
+      "Herbert Nordrum"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Focus Features",
+    "boxOffice": 45677696,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1503762,
+    "posterPath": ""
   },
   {
     "title": "Sentimental Value",
@@ -136728,6 +138883,34 @@
     "posterPath": "/nrdnN8WqvyOt8Bnl3hgWcZD6ZyM.jpg"
   },
   {
+    "title": "Smurfs",
+    "year": 2025,
+    "runtime": 89,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "director": "Chris Miller",
+    "cast": [
+      "Rihanna",
+      "James Corden",
+      "Nick Offerman",
+      "JP Karliak",
+      "Dan Levy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "The Smurfs",
+    "studio": "Paramount Pictures",
+    "boxOffice": 124157356,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 936108,
+    "posterPath": ""
+  },
+  {
     "title": "Smurfs: The Lost Village",
     "year": 2017,
     "runtime": 89,
@@ -137804,6 +139987,34 @@
     "popularity": 2.8399,
     "tmdbId": 110416,
     "posterPath": "/16LQC6zpqB0l74mVWb93a2oMFnX.jpg"
+  },
+  {
+    "title": "Song Sung Blue",
+    "year": 2025,
+    "runtime": 133,
+    "genres": [
+      "Music",
+      "Romance",
+      "Drama"
+    ],
+    "director": "Craig Brewer",
+    "cast": [
+      "Hugh Jackman",
+      "Kate Hudson",
+      "Michael Imperioli",
+      "Fisher Stevens",
+      "Jim Belushi"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Focus Features",
+    "boxOffice": 58697729,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1371185,
+    "posterPath": ""
   },
   {
     "title": "Song to Song",
@@ -139262,6 +141473,34 @@
     "posterPath": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
   },
   {
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "runtime": 145,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "director": "Destin Daniel Cretton",
+    "cast": [
+      "Tom Holland",
+      "Sadie Sink",
+      "Tramell Tillman",
+      "Zendaya",
+      "Jacob Batalon"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Spider-Man",
+    "studio": "Sony Pictures",
+    "boxOffice": 2539530215,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 969681,
+    "posterPath": ""
+  },
+  {
     "title": "Spider-Man: Far From Home",
     "year": 2019,
     "runtime": 129,
@@ -139454,6 +141693,33 @@
     "popularity": 2.2594,
     "tmdbId": 9080,
     "posterPath": "/s0Sx8nd9Irq0aCPbsN78s0DYVlG.jpg"
+  },
+  {
+    "title": "Spinal Tap II: The End Continues",
+    "year": 2025,
+    "runtime": 84,
+    "genres": [
+      "Comedy",
+      "Music"
+    ],
+    "director": "Rob Reiner",
+    "cast": [
+      "Christopher Guest",
+      "Michael McKean",
+      "Harry Shearer",
+      "Rob Reiner",
+      "Valerie Franco"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Spinal Tap",
+    "studio": "Bleecker Street",
+    "boxOffice": 3344424,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 975225,
+    "posterPath": ""
   },
   {
     "title": "Spiral: From the Book of Saw",
@@ -139944,6 +142210,33 @@
     "popularity": 2.9357,
     "tmdbId": 113,
     "posterPath": "/6SQQ5REuAz7k0FMQ9mSCT40T2LN.jpg"
+  },
+  {
+    "title": "Springsteen: Deliver Me from Nowhere",
+    "year": 2025,
+    "runtime": 120,
+    "genres": [
+      "Drama",
+      "Music"
+    ],
+    "director": "Scott Cooper",
+    "cast": [
+      "Jeremy Allen White",
+      "Jeremy Strong",
+      "Paul Walter Hauser",
+      "Stephen Graham",
+      "Odessa Young"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "20th Century Studios",
+    "boxOffice": 45240624,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1230368,
+    "posterPath": ""
   },
   {
     "title": "Spun",
@@ -141773,6 +144066,32 @@
     "posterPath": "/wMPv2Yz6QDzv6YhSbaqM48Medl1.jpg"
   },
   {
+    "title": "Steve",
+    "year": 2025,
+    "runtime": 92,
+    "genres": [
+      "Drama"
+    ],
+    "director": "Tim Mielants",
+    "cast": [
+      "Cillian Murphy",
+      "Tracey Ullman",
+      "Jay Lycurgo",
+      "Little Simz",
+      "Douggie McMeekin"
+    ],
+    "country": "Ireland",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1242404,
+    "posterPath": ""
+  },
+  {
     "title": "Steve Jobs",
     "year": 2015,
     "runtime": 122,
@@ -142598,6 +144917,33 @@
     "popularity": 3.6597,
     "tmdbId": 912908,
     "posterPath": "/n1hqbSCtyBAxaXEl1Dj3ipXJAJG.jpg"
+  },
+  {
+    "title": "Street Fighter",
+    "year": 2026,
+    "runtime": 120,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "director": "Kitao Sakurai",
+    "cast": [
+      "Andrew Koji",
+      "Noah Centineo",
+      "Callina Liang",
+      "David Dastmalchian",
+      "Andrew Schulz"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Street Fighter",
+    "studio": "Paramount Pictures",
+    "boxOffice": 102586573,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1153576,
+    "posterPath": ""
   },
   {
     "title": "Street Kings",
@@ -143833,6 +146179,34 @@
     "posterPath": "/57SZgdugVClIy22rfnANeBJ5KsN.jpg"
   },
   {
+    "title": "Super Troopers 3",
+    "year": 2026,
+    "runtime": 104,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Mystery"
+    ],
+    "director": "Jay Chandrasekhar",
+    "cast": [
+      "Jay Chandrasekhar",
+      "Kevin Heffernan",
+      "Steve Lemme",
+      "Paul Soter",
+      "Erik Stolhanske"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Super Troopers",
+    "studio": "Searchlight Pictures",
+    "boxOffice": 6858200,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 675871,
+    "posterPath": ""
+  },
+  {
     "title": "Superbad",
     "year": 2007,
     "runtime": 113,
@@ -143911,6 +146285,34 @@
     "popularity": 3.1126,
     "tmdbId": 9651,
     "posterPath": "/o49a2RDChZkry84LomEORCPDWfk.jpg"
+  },
+  {
+    "title": "Supergirl",
+    "year": 2026,
+    "runtime": 108,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "director": "Craig Gillespie",
+    "cast": [
+      "Milly Alcock",
+      "Eve Ridley",
+      "Matthias Schoenaerts",
+      "Jason Momoa",
+      "David Krumholtz"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "DC Universe",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 126466532,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1081003,
+    "posterPath": ""
   },
   {
     "title": "Superhero Movie",
@@ -152467,6 +154869,32 @@
     "posterPath": "/2d6qmkJz9AWqmk9wBWtd2uFX89t.jpg"
   },
   {
+    "title": "The Breadwinner",
+    "year": 2026,
+    "runtime": 100,
+    "genres": [
+      "Comedy"
+    ],
+    "director": "Eric Appel",
+    "cast": [
+      "Nate Bargatze",
+      "Mandy Moore",
+      "Colin Jost",
+      "Zach Cherry",
+      "Martin Herlihy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Sony Pictures",
+    "boxOffice": 20247080,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1440050,
+    "posterPath": ""
+  },
+  {
     "title": "The Break-Up",
     "year": 2006,
     "runtime": 106,
@@ -152545,6 +154973,34 @@
     "popularity": 0.7367,
     "tmdbId": 17350,
     "posterPath": "/1bxno5lAD6PzulewOT9joMfGPsU.jpg"
+  },
+  {
+    "title": "The Bride!",
+    "year": 2026,
+    "runtime": 127,
+    "genres": [
+      "Science Fiction",
+      "Horror",
+      "Fantasy"
+    ],
+    "director": "Maggie Gyllenhaal",
+    "cast": [
+      "Jessie Buckley",
+      "Christian Bale",
+      "Peter Sarsgaard",
+      "John Magaro",
+      "Jeannie Berlin"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 23944025,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1159831,
+    "posterPath": ""
   },
   {
     "title": "The Bridge on the River Kwai",
@@ -153258,6 +155714,36 @@
     "popularity": 5.2993,
     "tmdbId": 10588,
     "posterPath": "/uYYLz67e5xEQMsY858VSSCDsLU6.jpg"
+  },
+  {
+    "title": "The Cat in the Hat",
+    "year": 2026,
+    "runtime": 108,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "director": "Erica Rivinoja",
+    "cast": [
+      "Bill Hader",
+      "Xochitl Gomez",
+      "Tiago Martinez",
+      "Matt Berry",
+      "Quinta Brunson"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 92776124,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1117898,
+    "posterPath": ""
   },
   {
     "title": "The Cat Returns",
@@ -156087,6 +158573,34 @@
     "posterPath": "/2bhI7Ivk7VmvUaJaDTxJUgOXp1E.jpg"
   },
   {
+    "title": "The Death of Robin Hood",
+    "year": 2026,
+    "runtime": 123,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Action"
+    ],
+    "director": "Michael Sarnoski",
+    "cast": [
+      "Hugh Jackman",
+      "Jodie Comer",
+      "Bill Skarsgård",
+      "Murray Bartlett",
+      "Noah Jupe"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "A24",
+    "boxOffice": 9896460,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1284465,
+    "posterPath": ""
+  },
+  {
     "title": "The Death of Stalin",
     "year": 2017,
     "runtime": 107,
@@ -156469,6 +158983,33 @@
     "popularity": 286.1795,
     "tmdbId": 350,
     "posterPath": "/8912AsVuS7Sj915apArUFbv6F9L.jpg"
+  },
+  {
+    "title": "The Devil Wears Prada 2",
+    "year": 2026,
+    "runtime": 119,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "director": "David Frankel",
+    "cast": [
+      "Anne Hathaway",
+      "Meryl Streep",
+      "Emily Blunt",
+      "Stanley Tucci",
+      "Kenneth Branagh"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "The Devil Wears Prada",
+    "studio": "20th Century Studios",
+    "boxOffice": 693492689,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1314481,
+    "posterPath": ""
   },
   {
     "title": "The Devil's Advocate",
@@ -157017,6 +159558,34 @@
     "popularity": 2.7376,
     "tmdbId": 389053,
     "posterPath": "/z9VCm2E6gCAwbM2SELRawfqdXBO.jpg"
+  },
+  {
+    "title": "The Dog Stars",
+    "year": 2026,
+    "runtime": 119,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "director": "Ridley Scott",
+    "cast": [
+      "Jacob Elordi",
+      "Josh Brolin",
+      "Margaret Qualley",
+      "Guy Pearce",
+      "Benedict Wong"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "20th Century Studios",
+    "boxOffice": 39203493,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1384216,
+    "posterPath": ""
   },
   {
     "title": "The Domestics",
@@ -157813,6 +160382,34 @@
     "popularity": 5.227,
     "tmdbId": 516632,
     "posterPath": "/8apzu9JFTUMtOpYkHk6LNPOs3pY.jpg"
+  },
+  {
+    "title": "The End of Oak Street",
+    "year": 2026,
+    "runtime": 100,
+    "genres": [
+      "Science Fiction",
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "David Robert Mitchell",
+    "cast": [
+      "Anne Hathaway",
+      "Ewan McGregor",
+      "Maisy Stella",
+      "Christian Convery",
+      "Jordan Alexa Davis"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 121626243,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1101383,
+    "posterPath": ""
   },
   {
     "title": "The End of the Tour",
@@ -160364,6 +162961,34 @@
     "popularity": 2.7703,
     "tmdbId": 318121,
     "posterPath": "/zZ0eda1GyHILNSoq9KF5u0hcq6O.jpg"
+  },
+  {
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "year": 2026,
+    "runtime": 141,
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "director": "David Fincher",
+    "cast": [
+      "Brad Pitt",
+      "Elizabeth Debicki",
+      "Scott Caan",
+      "Yahya Abdul-Mateen II",
+      "Carla Gugino"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Once Upon a Time in Hollywood",
+    "studio": "Netflix",
+    "boxOffice": 9700000,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1457866,
+    "posterPath": ""
   },
   {
     "title": "The Gambler",
@@ -164995,6 +167620,34 @@
     "posterPath": "/lImKHDfExAulp16grYm8zD5eONE.jpg"
   },
   {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": 2026,
+    "runtime": 159,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "director": "Francis Lawrence",
+    "cast": [
+      "Joseph Zada",
+      "Jesse Plemons",
+      "Mckenna Grace",
+      "Ralph Fiennes",
+      "Glenn Close"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "The Hunger Games",
+    "studio": "Lionsgate",
+    "boxOffice": 556500049,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1300968,
+    "posterPath": ""
+  },
+  {
     "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
     "year": 2023,
     "runtime": 157,
@@ -166690,6 +169343,33 @@
     "posterPath": "/jcTq6gIskCsHlKDvCKKouEfiU66.jpg"
   },
   {
+    "title": "The Invite",
+    "year": 2026,
+    "runtime": 107,
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "director": "Olivia Wilde",
+    "cast": [
+      "Olivia Wilde",
+      "Seth Rogen",
+      "Penélope Cruz",
+      "Edward Norton"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "A24",
+    "boxOffice": 63069995,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 950028,
+    "posterPath": ""
+  },
+  {
     "title": "The Irishman",
     "year": 2019,
     "runtime": 209,
@@ -167766,6 +170446,33 @@
     "popularity": 6.325,
     "tmdbId": 45269,
     "posterPath": "/pVNKXVQFukBaCz6ML7GH3kiPlQP.jpg"
+  },
+  {
+    "title": "The King's Warden",
+    "year": 2026,
+    "runtime": 117,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "director": "Chang Hang-jun",
+    "cast": [
+      "Yoo Hai-jin",
+      "Park Ji-hoon",
+      "Yoo Ji-tae",
+      "Jeon Mi-do",
+      "Kim Min"
+    ],
+    "country": "South Korea",
+    "language": "Korean",
+    "franchise": "",
+    "studio": "Showbox",
+    "boxOffice": 123083015,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1321179,
+    "posterPath": ""
   },
   {
     "title": "The Kingdom",
@@ -171347,6 +174054,34 @@
     "posterPath": "/d4UNLLbxEAHGKu35nQ2Wcmce4fV.jpg"
   },
   {
+    "title": "The Magic Faraway Tree",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "director": "Ben Gregor",
+    "cast": [
+      "Billie Gadsdon",
+      "Nicola Coughlan",
+      "Delilah Bennett-Cardy",
+      "Phoenix Laroche",
+      "Nonso Anozie"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Entertainment Film Distributors",
+    "boxOffice": 34597338,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1140521,
+    "posterPath": ""
+  },
+  {
     "title": "The Magic Tuche",
     "year": 2018,
     "runtime": 92,
@@ -171897,6 +174632,35 @@
     "posterPath": "/xnEhm0CtgJoM9Z1dGGSQAwxU7oJ.jpg"
   },
   {
+    "title": "The Man with the Bag",
+    "year": 2026,
+    "runtime": 114,
+    "genres": [
+      "Family",
+      "Comedy",
+      "Action",
+      "Fantasy"
+    ],
+    "director": "Adam Shankman",
+    "cast": [
+      "Alan Ritchson",
+      "Arnold Schwarzenegger",
+      "Awkwafina",
+      "Michael Cyril Creighton",
+      "Liza Koshy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1137888,
+    "posterPath": ""
+  },
+  {
     "title": "The Man with the Golden Gun",
     "year": 1974,
     "runtime": 125,
@@ -172057,6 +174821,34 @@
     "popularity": 2.3988,
     "tmdbId": 14462,
     "posterPath": "/4xEWtEbKK2EXMZ8UPff8hDCSiVW.jpg"
+  },
+  {
+    "title": "The Mandalorian and Grogu",
+    "year": 2026,
+    "runtime": 132,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "director": "Jon Favreau",
+    "cast": [
+      "Pedro Pascal",
+      "Jeremy Allen White",
+      "Sigourney Weaver",
+      "Brendan Wayne",
+      "Lateef Crowder"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Star Wars",
+    "studio": "Lucasfilm",
+    "boxOffice": 345602060,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1228710,
+    "posterPath": ""
   },
   {
     "title": "The Many Adventures of Winnie the Pooh",
@@ -174888,6 +177680,34 @@
     "popularity": 2.3391,
     "tmdbId": 71864,
     "posterPath": "/24HWf4QBnEbNYDJfNFR1CmwtST5.jpg"
+  },
+  {
+    "title": "The Odyssey",
+    "year": 2026,
+    "runtime": 173,
+    "genres": [
+      "Adventure",
+      "Action",
+      "Fantasy"
+    ],
+    "director": "Christopher Nolan",
+    "cast": [
+      "Matt Damon",
+      "Tom Holland",
+      "Anne Hathaway",
+      "Robert Pattinson",
+      "Himesh Patel"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Universal Pictures",
+    "boxOffice": 1811799985,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1368337,
+    "posterPath": ""
   },
   {
     "title": "The Old Guard",
@@ -181755,6 +184575,34 @@
     "posterPath": "/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg"
   },
   {
+    "title": "The Sheep Detectives",
+    "year": 2026,
+    "runtime": 109,
+    "genres": [
+      "Comedy",
+      "Mystery",
+      "Family"
+    ],
+    "director": "Kyle Balda",
+    "cast": [
+      "Hugh Jackman",
+      "Nicholas Braun",
+      "Nicholas Galitzine",
+      "Molly Gordon",
+      "Julia Louis-Dreyfus"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 133133762,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1301421,
+    "posterPath": ""
+  },
+  {
     "title": "The Shining",
     "year": 1980,
     "runtime": 144,
@@ -182446,6 +185294,33 @@
     "posterPath": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
   },
   {
+    "title": "The Social Reckoning",
+    "year": 2026,
+    "runtime": 113,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "director": "Aaron Sorkin",
+    "cast": [
+      "Mikey Madison",
+      "Jeremy Allen White",
+      "Jeremy Strong",
+      "Betty Gilpin",
+      "Wunmi Mosaku"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Sony Pictures",
+    "boxOffice": 18316350,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1281331,
+    "posterPath": ""
+  },
+  {
     "title": "The Soloist",
     "year": 2009,
     "runtime": 117,
@@ -182773,6 +185648,36 @@
     "popularity": 4.7361,
     "tmdbId": 8204,
     "posterPath": "/uN7MUMaCXfa8DbMMp61A8iXEcEG.jpg"
+  },
+  {
+    "title": "The SpongeBob Movie: Search for SquarePants",
+    "year": 2025,
+    "runtime": 88,
+    "genres": [
+      "Adventure",
+      "Family",
+      "Animation",
+      "Comedy",
+      "Fantasy"
+    ],
+    "director": "Derek Drymon",
+    "cast": [
+      "Tom Kenny",
+      "Mark Hamill",
+      "Clancy Brown",
+      "Bill Fagerbakke",
+      "Rodger Bumpass"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "SpongeBob SquarePants",
+    "studio": "Paramount Pictures",
+    "boxOffice": 169269936,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 991494,
+    "posterPath": ""
   },
   {
     "title": "The SpongeBob Movie: Sponge on the Run",
@@ -183267,6 +186172,33 @@
     "popularity": 6.1532,
     "tmdbId": 1010600,
     "posterPath": "/oYsCNpW4k7Pd7ac3uQfBhr2ihtW.jpg"
+  },
+  {
+    "title": "The Strangers: Chapter 2",
+    "year": 2025,
+    "runtime": 98,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": "Renny Harlin",
+    "cast": [
+      "Madelaine Petsch",
+      "Froy Gutierrez",
+      "Gabriel Basso",
+      "Ema Horvath",
+      "Brooke Lena Johnson"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "The Strangers",
+    "studio": "Lionsgate",
+    "boxOffice": 21921749,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1010756,
+    "posterPath": ""
   },
   {
     "title": "The Strangers: Prey at Night",
@@ -184362,6 +187294,33 @@
     "popularity": 21.0507,
     "tmdbId": 218,
     "posterPath": "/qvktm0BHcnmDpul4Hz01GIazWPr.jpg"
+  },
+  {
+    "title": "The Testament of Ann Lee",
+    "year": 2025,
+    "runtime": 137,
+    "genres": [
+      "History",
+      "Drama"
+    ],
+    "director": "Mona Fastvold",
+    "cast": [
+      "Amanda Seyfried",
+      "Lewis Pullman",
+      "Thomasin McKenzie",
+      "Matthew Beard",
+      "Christopher Abbott"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Searchlight Pictures",
+    "boxOffice": 4197171,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1401281,
+    "posterPath": ""
   },
   {
     "title": "The Texas Chain Saw Massacre",
@@ -186041,6 +189000,35 @@
     "popularity": 9.1308,
     "tmdbId": 18239,
     "posterPath": "/k2qTooPlHffgNABNWxeJdGMglPK.jpg"
+  },
+  {
+    "title": "The Twits",
+    "year": 2025,
+    "runtime": 99,
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "director": "Phil Johnston",
+    "cast": [
+      "Margo Martindale",
+      "Johnny Vegas",
+      "Maitreyi Ramakrishnan",
+      "Ryan Anderson Lopez",
+      "Emilia Clarke"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 927254,
+    "posterPath": ""
   },
   {
     "title": "The Two Faces of January",
@@ -190107,6 +193095,34 @@
     "posterPath": "/yMGfJeTXUdIjOqjS0jJfjgYEuYC.jpg"
   },
   {
+    "title": "They Will Kill You",
+    "year": 2026,
+    "runtime": 94,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror"
+    ],
+    "director": "Kirill Sokolov",
+    "cast": [
+      "Zazie Beetz",
+      "Patricia Arquette",
+      "Myha'la",
+      "Paterson Joseph",
+      "Tom Felton"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Warner Bros. Pictures",
+    "boxOffice": 19382152,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1292695,
+    "posterPath": ""
+  },
+  {
     "title": "Thick as Thieves",
     "year": 2009,
     "runtime": 104,
@@ -192923,6 +195939,33 @@
     "posterPath": "/df7pp0jSs4wRxfWHtdgCaDPelmm.jpg"
   },
   {
+    "title": "Tom Clancy's Jack Ryan: Ghost War",
+    "year": 2026,
+    "runtime": 107,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "director": "Andrew Bernstein",
+    "cast": [
+      "John Krasinski",
+      "Wendell Pierce",
+      "Sienna Miller",
+      "Michael Kelly",
+      "Max Beesley"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Jack Ryan",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1380291,
+    "posterPath": ""
+  },
+  {
     "title": "Tom Clancy's Without Remorse",
     "year": 2021,
     "runtime": 110,
@@ -193167,6 +196210,33 @@
     "popularity": 1.6003,
     "tmdbId": 374475,
     "posterPath": "/v3gf7T8hb8aYv05X2jHmxJQWPZr.jpg"
+  },
+  {
+    "title": "Tony",
+    "year": 2026,
+    "runtime": 107,
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "director": "Matt Johnson",
+    "cast": [
+      "Dominic Sessa",
+      "Antonio Banderas",
+      "Emilia Jones",
+      "Stavros Halkias",
+      "Leo Woodall"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "A24",
+    "boxOffice": 19276950,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1329016,
+    "posterPath": ""
   },
   {
     "title": "Tooth Fairy",
@@ -193663,6 +196733,35 @@
     "popularity": 15.4436,
     "tmdbId": 301528,
     "posterPath": "/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg"
+  },
+  {
+    "title": "Toy Story 5",
+    "year": 2026,
+    "runtime": 102,
+    "genres": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Adventure"
+    ],
+    "director": "Andrew Stanton",
+    "cast": [
+      "Joan Cusack",
+      "Tom Hanks",
+      "Tim Allen",
+      "Conan O'Brien",
+      "Scarlett Spears"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Toy Story",
+    "studio": "Pixar",
+    "boxOffice": 1149382073,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1084244,
+    "posterPath": ""
   },
   {
     "title": "Toy Story of Terror!",
@@ -194903,6 +198002,34 @@
     "popularity": 3.0625,
     "tmdbId": 736526,
     "posterPath": "/ulgKdif3ubMACDltr8VZy6fyVjW.jpg"
+  },
+  {
+    "title": "Troll 2",
+    "year": 2025,
+    "runtime": 102,
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "director": "Roar Uthaug",
+    "cast": [
+      "Ine Marie Wilmann",
+      "Kim S. Falck-Jørgensen",
+      "Mads Sjøgård Pettersen",
+      "Sara Khorami",
+      "Karoline Viktoria Sletteng Garvang"
+    ],
+    "country": "Norway",
+    "language": "Norwegian",
+    "franchise": "Troll",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1180831,
+    "posterPath": ""
   },
   {
     "title": "Troll Hunter",
@@ -196602,6 +199729,34 @@
     "popularity": 2.1569,
     "tmdbId": 626,
     "posterPath": "/obvE7ElAvCUhKtWFwDSvNbPw9PV.jpg"
+  },
+  {
+    "title": "Unabomber",
+    "year": 2026,
+    "runtime": 101,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Crime"
+    ],
+    "director": "Janus Metz",
+    "cast": [
+      "Russell Crowe",
+      "Jacob Tremblay",
+      "Shailene Woodley",
+      "Annabelle Wallis",
+      "Alexander Ludwig"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Netflix",
+    "boxOffice": 0,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1492640,
+    "posterPath": ""
   },
   {
     "title": "Unbreakable",
@@ -199074,6 +202229,33 @@
     "posterPath": "/b9pCYixO3ZO7tB303efB3O4nkqC.jpg"
   },
   {
+    "title": "Verity",
+    "year": 2026,
+    "runtime": 117,
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "director": "Michael Showalter",
+    "cast": [
+      "Dakota Johnson",
+      "Anne Hathaway",
+      "Josh Hartnett",
+      "Brady Wagner",
+      "Ismael Cruz Cordova"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Amazon MGM Studios",
+    "boxOffice": 179674074,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1283515,
+    "posterPath": ""
+  },
+  {
     "title": "Veronica",
     "year": 2017,
     "runtime": 105,
@@ -199566,6 +202748,33 @@
     "popularity": 4.3899,
     "tmdbId": 899112,
     "posterPath": "/e8CpMgdyihz9Td7amQDqubPuzfN.jpg"
+  },
+  {
+    "title": "Violent Night 2",
+    "year": 2026,
+    "runtime": 110,
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "director": "Tommy Wirkola",
+    "cast": [
+      "David Harbour",
+      "Jared Harris",
+      "Daniela Melchior",
+      "Kristen Bell",
+      "Joe Pantoliano"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "Violent Night",
+    "studio": "Universal Pictures",
+    "boxOffice": 22165625,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1078446,
+    "posterPath": ""
   },
   {
     "title": "Violet Evergarden: The Movie",
@@ -202172,6 +205381,32 @@
     "posterPath": "/eTwZCGbCIKmfwfRkbmh2fbuuH5w.jpg"
   },
   {
+    "title": "Whalefall",
+    "year": 2026,
+    "runtime": 106,
+    "genres": [
+      "Thriller"
+    ],
+    "director": "Brian Duffield",
+    "cast": [
+      "Austin Abrams",
+      "Josh Brolin",
+      "Elisabeth Shue",
+      "John Ortiz",
+      "Jane Levy"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "20th Century Studios",
+    "boxOffice": 39806013,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1255833,
+    "posterPath": ""
+  },
+  {
     "title": "What a Beautiful Day",
     "year": 2011,
     "runtime": 92,
@@ -204146,6 +207381,34 @@
     "posterPath": "/qYyPCZcpNGZwbyBo1gwdCiW5hHC.jpg"
   },
   {
+    "title": "Wild Horse Nine",
+    "year": 2026,
+    "runtime": 117,
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "director": "Martin McDonagh",
+    "cast": [
+      "John Malkovich",
+      "Sam Rockwell",
+      "Steve Buscemi",
+      "Mariana di Girolamo",
+      "Ailín Salas"
+    ],
+    "country": "UK",
+    "language": "English",
+    "franchise": "",
+    "studio": "Searchlight Pictures",
+    "boxOffice": 52671964,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 891621,
+    "posterPath": ""
+  },
+  {
     "title": "Wild Strawberries",
     "year": 1957,
     "runtime": 91,
@@ -204307,6 +207570,34 @@
     "popularity": 2.0777,
     "tmdbId": 417812,
     "posterPath": "/hQSUwjSSRtWCA5EBoY22gGzaE8Y.jpg"
+  },
+  {
+    "title": "Wildwood",
+    "year": 2026,
+    "runtime": 132,
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Adventure"
+    ],
+    "director": "Travis Knight",
+    "cast": [
+      "Peyton Elizabeth Lee",
+      "Jacob Tremblay",
+      "Carey Mulligan",
+      "Mahershala Ali",
+      "Richard E. Grant"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Laika",
+    "boxOffice": 84221286,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 791523,
+    "posterPath": ""
   },
   {
     "title": "Willow",
@@ -207454,6 +210745,34 @@
     "popularity": 2.3251,
     "tmdbId": 11904,
     "posterPath": "/aOxVYvQoAfNSns4hW5Ah55GBzgq.jpg"
+  },
+  {
+    "title": "Young Washington",
+    "year": 2026,
+    "runtime": 121,
+    "genres": [
+      "History",
+      "War",
+      "Drama"
+    ],
+    "director": "Jon Erwin",
+    "cast": [
+      "William Franklyn-Miller",
+      "Ben Kingsley",
+      "Mary-Louise Parker",
+      "Leo Hanna",
+      "Mia Rodgers"
+    ],
+    "country": "USA",
+    "language": "English",
+    "franchise": "",
+    "studio": "Angel Studios",
+    "boxOffice": 47262478,
+    "voteCount": 0,
+    "voteAverage": 0,
+    "popularity": 0,
+    "tmdbId": 1308767,
+    "posterPath": ""
   },
   {
     "title": "Your Fault",
