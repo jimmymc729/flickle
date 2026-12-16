@@ -187,3 +187,10 @@ Original prompt: i think the problem might still exist on mobile, can you check 
   - Confetti motion revision: increased upward burst density but changed the keyframes to arc up first, then drift downward with a longer fall, aiming for a more realistic confetti feel instead of a straight particle burst.
 
   - Replaced the confetti experiment with a cleaner Hollywood-style sparkle burst: kept the soft starburst behind the winning card, removed falling pieces, and added a few short-lived gold/white/green sparkle flares instead.
+
+- Locked daily answers (December 16):
+  - Added `DAILY_ANSWER_SCHEDULE` near the top of the inline script: a fixed date → [title, year] list from 2026-05-01 through 2027-12-31 (610 days), recorded from the live weighted picker.
+  - Daily and archive puzzles now call `pickDailyAnswer()`, which reads the locked list first and only falls back to `pickWeightedMovie()` for dates not listed. Practice (jam) and custom challenges are unchanged.
+  - Why: the picker recalculated answers from the movie list on every load, so adding one movie to the answer pool would have changed ~half of all archive answers (310 of 610 days in a test). The server stores archive guesses but not answers.
+  - Verified locally: all 610 dates give the same answer as the live site; adding a test movie moved 0 locked days; archive page loads for 5 sample dates matched live flickle.io.
+  - Future dates in the list can be edited freely to add new movies or remove repeats; past dates must never be edited.
