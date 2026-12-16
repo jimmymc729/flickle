@@ -2571,6 +2571,104 @@
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
+    /* Big "Correct!" moment shown the instant a game is won. */
+    .correct-pop {
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: radial-gradient(circle at 50% 45%, rgba(20, 60, 38, 0.72), rgba(6, 8, 14, 0.78) 70%);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+      cursor: pointer;
+      animation: correct-pop-bg 2300ms ease both;
+    }
+    .correct-pop-card {
+      position: relative;
+      text-align: center;
+      animation: correct-pop-in 620ms cubic-bezier(0.18, 1.5, 0.4, 1) both;
+    }
+    .correct-pop-check {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #82e6a0;
+      color: #0c1a12;
+      font-size: 3.4rem;
+      font-weight: 900;
+      line-height: 1;
+      box-shadow: 0 0 0 10px rgba(130, 230, 160, 0.18), 0 0 60px rgba(130, 230, 160, 0.55);
+      animation: correct-pop-check 700ms cubic-bezier(0.18, 1.6, 0.4, 1) 120ms both;
+    }
+    .correct-pop-word {
+      font-size: clamp(3.4rem, 15vw, 6.4rem);
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      line-height: 1;
+      color: #82e6a0;
+      text-transform: uppercase;
+      text-shadow: 0 4px 0 #2f8a52, 0 0 40px rgba(130, 230, 160, 0.6);
+    }
+    .correct-pop-title {
+      margin-top: 14px;
+      font-size: clamp(1.2rem, 5vw, 1.7rem);
+      font-weight: 800;
+      color: #f7f9ff;
+    }
+    .correct-pop-score {
+      margin-top: 6px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffe084;
+    }
+    .correct-pop-confetti {
+      position: absolute;
+      left: 50%;
+      top: 42%;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+    .correct-pop-confetti i {
+      position: absolute;
+      width: var(--w);
+      height: var(--h);
+      border-radius: 3px;
+      background: var(--c);
+      opacity: 0;
+      animation: correct-pop-fly 1500ms cubic-bezier(0.12, 0.7, 0.3, 1) var(--d) both;
+    }
+    .correct-pop.leaving {
+      animation: correct-pop-out 260ms ease both;
+    }
+    @keyframes correct-pop-bg {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    @keyframes correct-pop-in {
+      0% { opacity: 0; transform: scale(0.4) rotate(-6deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+    @keyframes correct-pop-check {
+      0% { opacity: 0; transform: scale(0) rotate(-40deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+    @keyframes correct-pop-fly {
+      0% { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+      75% { opacity: 1; }
+      100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--r)); }
+    }
+    @keyframes correct-pop-out {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+
     @keyframes win-starburst {
       0% {
         opacity: 0;
@@ -3579,7 +3677,8 @@
     const HINT_POINTS_NEAR = 1;
     const HINT_POINT_COST = 50;
     const HINTS_MAX_PER_GAME = 3;
-    const WIN_REVEAL_HOLD_MS = 2000;
+    const WIN_REVEAL_HOLD_MS = 2400;
+    const CORRECT_POP_MS = 2100;
     const WIN_REVEAL_SCROLL_DELAY_MS = 220;
     const ANSWER_MIN_VOTES = 700;
     const ANSWER_MIN_RATING = 6.0;
@@ -12772,6 +12871,7 @@
         state.won = true;
         state.winCelebrating = true;
         state.message = `Correct. You solved Flickle in ${state.guesses.length}/${MAX_GUESSES}.`;
+        showCorrectPop(answer, state.guesses.length);
         postGamePanelsAnimated = false;
         winRevealHoldUntil = Date.now() + WIN_REVEAL_HOLD_MS;
         if (winRevealReleaseTimer) {
@@ -13693,6 +13793,60 @@
       lastPointFxGuessCount = safeGuesses.length;
       ensureRatingDataForMovie(answer);
       ensureLanguageDataForMovie(answer);
+    }
+
+    let correctPopTimer = null;
+    function showCorrectPop(movie, guessCount) {
+      const old = document.querySelector(".correct-pop");
+      if (old) old.remove();
+      if (correctPopTimer) window.clearTimeout(correctPopTimer);
+      const pop = document.createElement("div");
+      pop.className = "correct-pop";
+      pop.setAttribute("role", "alert");
+      const word = guessCount === 1 ? "First try!" : "Correct!";
+      const score = guessCount === 1
+        ? "Solved in 1 guess"
+        : `Solved in ${guessCount}/${MAX_GUESSES}`;
+      const title = movie && movie.title ? `${movie.title}${movie.year ? ` (${movie.year})` : ""}` : "";
+      pop.innerHTML = `
+        <div class="correct-pop-card">
+          <div class="correct-pop-confetti"></div>
+          <div class="correct-pop-check" aria-hidden="true">✓</div>
+          <div class="correct-pop-word"></div>
+          <div class="correct-pop-title"></div>
+          <div class="correct-pop-score"></div>
+        </div>`;
+      pop.querySelector(".correct-pop-word").textContent = word;
+      pop.querySelector(".correct-pop-title").textContent = title;
+      pop.querySelector(".correct-pop-score").textContent = score;
+      if (!prefersReducedMotion()) {
+        const confetti = pop.querySelector(".correct-pop-confetti");
+        const colours = ["#82e6a0", "#ffe084", "#f5f8ff", "#72e6b0", "#ff8fa3", "#8fc7ff"];
+        for (let i = 0; i < 46; i += 1) {
+          const angle = (Math.PI * 2 * i) / 46 + Math.random() * 0.3;
+          const dist = 150 + Math.random() * 230;
+          const bit = document.createElement("i");
+          bit.style.setProperty("--dx", `${Math.round(Math.cos(angle) * dist)}px`);
+          bit.style.setProperty("--dy", `${Math.round(Math.sin(angle) * dist + 60)}px`);
+          bit.style.setProperty("--r", `${Math.round(Math.random() * 720 - 360)}deg`);
+          bit.style.setProperty("--w", `${6 + Math.round(Math.random() * 5)}px`);
+          bit.style.setProperty("--h", `${9 + Math.round(Math.random() * 8)}px`);
+          bit.style.setProperty("--d", `${Math.round(Math.random() * 160)}ms`);
+          bit.style.setProperty("--c", colours[i % colours.length]);
+          confetti.appendChild(bit);
+        }
+      }
+      const close = () => {
+        if (!pop.isConnected || pop.classList.contains("leaving")) return;
+        pop.classList.add("leaving");
+        window.setTimeout(() => pop.remove(), 260);
+      };
+      pop.addEventListener("click", close);
+      document.body.appendChild(pop);
+      correctPopTimer = window.setTimeout(() => {
+        correctPopTimer = null;
+        close();
+      }, CORRECT_POP_MS);
     }
 
     function buildWinConfettiBurst() {
