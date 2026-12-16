@@ -1825,5 +1825,361 @@ window.FLICKLE_CURATED_FACTS = {
   ],
   "xXx: Return of Xander Cage": [
     "xXx: Return of Xander Cage was designed as a globe-spanning action movie, with filming taking place across multiple countries including the Philippines and Canada."
+  ],
+  "2001: A Space Odyssey": [
+      "Arthur C. Clarke wrote the novel at the same time as he and Stanley Kubrick wrote the screenplay, partly building on his earlier short story “The Sentinel.”",
+      "Stanley Kubrick’s only personal Oscar win came from this film, and it was for Best Visual Effects."
+  ],
+  "Ant-Man": [
+      "Edgar Wright spent about eight years developing this film before leaving over creative differences, and Peyton Reed stepped in to direct.",
+      "Paul Rudd didn’t just star: he and Adam McKay rewrote the script after Edgar Wright left the project."
+  ],
+  "Avengers: Age of Ultron": [
+      "James Spader didn't just voice the villain robot: he performed the role on set in a motion-capture suit, acting face to face with the other Avengers.",
+      "Elizabeth Olsen and Aaron Taylor-Johnson play twin siblings here, just a year after playing a married couple in Godzilla."
+  ],
+  "Bad Boys": [
+      "It was first written as a buddy-cop comedy for Saturday Night Live stars Dana Carvey and Jon Lovitz before Will Smith and Martin Lawrence took over.",
+      "It was Michael Bay’s first feature film, and he says he paid $25,000 of his own money to film a big explosion the studio wouldn’t fund."
+  ],
+  "Ballerina": [
+      "Ana de Armas used a real flamethrower for the big fire fight, which director Len Wiseman said was about 90% practical.",
+      "It was Lance Reddick’s final film appearance as Charon; he finished filming before his death in 2023."
+  ],
+  "Batman v Superman: Dawn of Justice": [
+      "This was Wonder Woman’s first appearance in a live-action theatrical film, with Gal Gadot in the role.",
+      "Ben Affleck’s casting as Batman drew such backlash that fans started online petitions to have him replaced."
+  ],
+  "Beauty and the Beast": [
+      "Emma Watson turned down the lead in Disney’s live-action Cinderella so she could play Belle instead.",
+      "It earned more than $1.2 billion worldwide, making it one of the highest-grossing musicals ever made."
+  ],
+  "Big Hero 6": [
+      "Baymax’s soft, huggable body was inspired by a real inflatable robot arm the director saw at Carnegie Mellon University’s Robotics Institute.",
+      "Disney built a brand-new rendering system called Hyperion to light San Fransokyo, a city of about 83,000 buildings."
+  ],
+  "Black Panther: Wakanda Forever": [
+      "Angela Bassett’s nomination for playing Queen Ramonda was the first acting Oscar nomination ever for a Marvel Studios film.",
+      "Rihanna’s song “Lift Me Up” was her first new solo single since 2016, and it earned an Oscar nomination."
+  ],
+  "Black Widow": [
+      "Originally due in May 2020, it was pushed back more than a year by the pandemic and then released in theaters and on Disney+ on the same day.",
+      "Scarlett Johansson was also an executive producer, and she later sued Disney over the streaming release before the two sides settled."
+  ],
+  "Blended": [
+      "This was the third movie to pair Adam Sandler and Drew Barrymore as a couple, after The Wedding Singer and 50 First Dates.",
+      "The African safari scenes were filmed on location in South Africa, including at the Sun City resort."
+  ],
+  "Brother Bear": [
+      "The picture literally gets wider after Kenai becomes a bear, switching from a narrower frame to a wide 2.35:1 screen to match his new view of the world.",
+      "The two comic moose are voiced by Rick Moranis and Dave Thomas, playing off their Bob and Doug McKenzie characters from SCTV."
+  ],
+  "Bullet Train": [
+      "The story is adapted from the Japanese novel “Maria Beetle” by Kōtarō Isaka.",
+      "The film’s stunt coordinator said Brad Pitt performed about 95% of his own stunts."
+  ],
+  "Call Me by Your Name": [
+      "Screenwriter James Ivory won the Oscar for Best Adapted Screenplay at 89, making him the oldest person ever to win a competitive Academy Award.",
+      "It was filmed around Crema in northern Italy, the town where director Luca Guadagnino lives."
+  ],
+  "Captain America: Civil War": [
+      "Tom Holland’s Spider-Man made his first appearance in the Marvel Cinematic Universe here, after Sony and Marvel struck a deal to share the character.",
+      "Chadwick Boseman debuted as Black Panther in this film, two years before his character got his own movie."
+  ],
+  "Captain America: The Winter Soldier": [
+      "Robert Redford was cast as a nod to 1970s spy thrillers like Three Days of the Condor, which the directors called a huge creative influence.",
+      "Directors Joe and Anthony Russo were best known for TV comedies like Community before Marvel handed them this spy thriller."
+  ],
+  "Captain Marvel": [
+      "Goose the cat was played by four different cats, with a cat named Reggie doing most of the work.",
+      "It was the first female-led superhero film to earn more than $1 billion worldwide."
+  ],
+  "Click": [
+      "The makeup that aged Adam Sandler through the years earned an Oscar nomination for Best Makeup.",
+      "Kazu Tsuji, one of the makeup artists, later won two Oscars, including one for turning Gary Oldman into Winston Churchill."
+  ],
+  "Closer": [
+      "Natalie Portman and Clive Owen both won Golden Globes for their supporting roles and earned Oscar nominations too.",
+      "It’s based on Patrick Marber’s stage play, where Clive Owen originally played Dan before switching to the role of Larry for the film."
+  ],
+  "Cruella": [
+      "Emma Stone wore 47 different looks, and Emma Thompson wore 33, in what costume designer Jenny Beavan called the biggest project of her career.",
+      "Jenny Beavan won the Oscar for Best Costume Design for it; one of her designs was a gown with a train about 40 feet long."
+  ],
+  "Dawn of the Planet of the Apes": [
+      "Instead of staying on soundstages, the apes’ performance capture was filmed outdoors in the rainy forests of British Columbia and in Louisiana.",
+      "Toby Kebbell, who played the scarred ape Koba, went on to play Doctor Doom the very next year."
+  ],
+  "Despicable Me 4": [
+      "With this film, the Despicable Me and Minions series became the first animated franchise ever to pass $5 billion at the global box office.",
+      "Will Ferrell voices the new villain, Maxime Le Mal, an old school rival of Gru’s."
+  ],
+  "F1": [
+      "Seven-time world champion Lewis Hamilton was a producer, and the crew filmed at real Grand Prix weekends with the fictional team given its own pit garage.",
+      "It passed World War Z to become the highest-grossing film of Brad Pitt’s career as a leading man."
+  ],
+  "Fast & Furious Presents: Hobbs & Shaw": [
+      "It was the first spin-off film in the Fast & Furious series, built around two characters from the main movies.",
+      "The scenes set in Samoa, Dwayne Johnson’s family homeland, were actually filmed on the Hawaiian island of Kauai."
+  ],
+  "Gifted": [
+      "Tom Flynn’s script made the 2014 Black List, an annual survey of the best unproduced screenplays in Hollywood.",
+      "Although the story is set in Florida, it was filmed in Savannah and on Tybee Island in Georgia."
+  ],
+  "Girl, Interrupted": [
+      "Angelina Jolie won the Oscar for Best Supporting Actress for her role as Lisa.",
+      "Winona Ryder championed the project for years and served as an executive producer of the adaptation of Susanna Kaysen’s memoir."
+  ],
+  "Harry Potter and the Chamber of Secrets": [
+      "Richard Harris died just weeks before it opened, making this his final appearance as Dumbledore.",
+      "Dobby the house-elf was brought to life with computer animation and voiced by Toby Jones."
+  ],
+  "Harry Potter and the Deathly Hallows: Part 1": [
+      "It was the first Harry Potter book to be split into two films, so the story could keep more of the book’s details.",
+      "It was meant to come out in 3D, but Warner Bros. cancelled that five weeks before release because the conversion couldn’t be finished in time."
+  ],
+  "Hidden Figures": [
+      "The scene where Kevin Costner smashes the “Colored Ladies Room” sign was invented for the film; it never happened at NASA.",
+      "Katherine Johnson herself, then 98 years old, joined the film’s stars on stage at the 2017 Oscars."
+  ],
+  "Hook": [
+      "Glenn Close has a surprise cameo as a bearded male pirate who gets punished by being locked in a box of scorpions.",
+      "George Lucas and Carrie Fisher make a blink-and-you’ll-miss-it cameo as a couple kissing on a bridge."
+  ],
+  "I, Robot": [
+      "The script began as an unrelated original screenplay called Hardwired, which was later reworked to borrow ideas and the title from Isaac Asimov’s stories.",
+      "Alan Tudyk played the robot Sonny on set in a motion-capture suit, and his performance was turned into the digital character."
+  ],
+  "IF": [
+      "Brad Pitt is credited as Keith, an imaginary friend who is completely invisible and never speaks, so you never see or hear him.",
+      "John Krasinski wrote and directed it, and he also plays Bea’s dad and voices the imaginary friend Marshmallow."
+  ],
+  "Indiana Jones and the Dial of Destiny": [
+      "It was the first Indiana Jones film not directed by Steven Spielberg; James Mangold took over.",
+      "John Williams’s score earned him an Oscar nomination at age 91, making him the oldest competitive Oscar nominee ever."
+  ],
+  "Indiana Jones and the Last Crusade": [
+      "Sean Connery, who plays Indy’s father, was only about 12 years older than Harrison Ford.",
+      "River Phoenix plays young Indy, and he had already played Harrison Ford’s son in the drama The Mosquito Coast."
+  ],
+  "Iron Man 3": [
+      "Robert Downey Jr. injured his ankle performing a stunt during filming, which halted production for several weeks.",
+      "The midair rescue of the plane passengers was filmed with real skydivers from the Red Bull Air Force team."
+  ],
+  "Jack Reacher": [
+      "Author Lee Child, who created Reacher, has a cameo as a desk sergeant.",
+      "Tom Cruise did all of his own driving in the big car chase, and filmmaker Werner Herzog plays the villain."
+  ],
+  "John Wick: Chapter 2": [
+      "It reunited Keanu Reeves and Laurence Fishburne on screen for the first time since the Matrix trilogy.",
+      "Keanu Reeves trained for months at a competitive shooting range with champion shooter Taran Butler to handle the gunplay himself."
+  ],
+  "John Wick: Chapter 3 - Parabellum": [
+      "Halle Berry broke three ribs while rehearsing her fight scenes and kept training until she couldn’t anymore.",
+      "Yayan Ruhian and Cecep Arif Rahman, martial artists from the Indonesian action film The Raid 2, appear as assassins."
+  ],
+  "Jurassic World: Fallen Kingdom": [
+      "Jeff Goldblum returned as Ian Malcolm for the first time since The Lost World: Jurassic Park in 1997.",
+      "It earned more than $1.3 billion worldwide, making it one of the highest-grossing films of its year."
+  ],
+  "Kung Fu Panda 3": [
+      "The Chinese version wasn’t just dubbed: animators re-did the characters’ mouth movements so they matched the Mandarin dialogue, a first for DreamWorks.",
+      "It made about $58 million in its first weekend in China, the biggest opening ever for an animated film there at the time."
+  ],
+  "Les Misérables": [
+      "The cast sang live on set while a pianist played into hidden earpieces, instead of miming to pre-recorded tracks.",
+      "Colm Wilkinson, who first played Jean Valjean on stage in London and on Broadway, appears as the kindly Bishop."
+  ],
+  "Love & Other Drugs": [
+      "The story is based on Jamie Reidy’s real-life memoir about working as a pharmaceutical salesman.",
+      "Jake Gyllenhaal and Anne Hathaway had already played a married couple in Brokeback Mountain five years earlier."
+  ],
+  "Lucy": [
+      "Korean star Choi Min-sik, famous for Oldboy, plays the villain and speaks only Korean throughout the film.",
+      "The story is built on the old idea that people only use 10% of their brains, which scientists say is a myth."
+  ],
+  "Maleficent": [
+      "Angelina Jolie’s daughter Vivienne played young Aurora, partly because other children on set were scared of Jolie in her horns and makeup.",
+      "Makeup legend Rick Baker made Maleficent’s horns, sculpting them from molds of Jolie’s head."
+  ],
+  "Materialists": [
+      "Writer-director Celine Song based the story on the six months she spent working as a matchmaker in New York.",
+      "Like Celine Song’s first film, Past Lives, it was shot on 35mm film."
+  ],
+  "Megamind": [
+      "During development the film was called Master Mind and then Oobermind, and the hero was named Uberman before becoming Metro Man.",
+      "Robert Downey Jr. was originally cast as the lead but left over scheduling conflicts, so Will Ferrell took the role."
+  ],
+  "Mercy": [
+      "Chris Pratt asked to be truly strapped into the execution chair for the trial scenes so his struggle would feel real.",
+      "Pratt and Rebecca Ferguson filmed on separate stages and heard each other through earpieces, performing long scenes almost like a stage play."
+  ],
+  "Mission: Impossible - Dead Reckoning Part One": [
+      "Tom Cruise rode a motorbike off a real Norwegian cliff and parachuted down, and he filmed it on the very first day of shooting.",
+      "Cruise said he did the cliff stunt first so that if anything went wrong, the crew wouldn’t have wasted time filming the rest."
+  ],
+  "Mission: Impossible - Rogue Nation": [
+      "Tom Cruise really hung from the outside of an Airbus A400M as it took off, doing the stunt eight times.",
+      "For the underwater vault scene, Tom Cruise trained to hold his breath for about six minutes."
+  ],
+  "Mortal Kombat Legends: Scorpion's Revenge": [
+      "Mortal Kombat co-creator Ed Boon served as a creative consultant on the film.",
+      "Joel McHale from the sitcom Community voices Johnny Cage, and he came back for later Mortal Kombat Legends films."
+  ],
+  "Mr. & Mrs. Smith": [
+      "Simon Kinberg wrote the script while he was still a film student at Columbia University.",
+      "The story was later remade as a TV series starring Donald Glover and Maya Erskine."
+  ],
+  "My Fault": [
+      "It’s based on a book series by Mercedes Ron, who first posted the story for free on the online reading site Wattpad.",
+      "It became Prime Video’s most-watched non-English original film at the time, reaching the top 10 in more than 190 countries."
+  ],
+  "No Hard Feelings": [
+      "The premise came from a real Craigslist ad from parents looking for someone to date their son, which producers sent to the director.",
+      "Andrew Barth Feldman, who plays Percy, had starred as Evan Hansen on Broadway before landing this role."
+  ],
+  "No Time to Die": [
+      "Billie Eilish was 18 when she recorded the theme song, the youngest artist ever to do a Bond theme, and it went on to win an Oscar.",
+      "Daniel Craig asked Fleabag creator Phoebe Waller-Bridge to help polish the script."
+  ],
+  "Now You See Me": [
+      "Famed magician David Copperfield worked as a consultant and co-producer to help make the tricks believable.",
+      "Isla Fisher has said she nearly drowned for real while filming the water-tank escape when she got stuck in the chains."
+  ],
+  "Project Hail Mary": [
+      "Ryan Gosling signed on to star before the book was even published.",
+      "Rocky the alien is a real puppet on set, and lead puppeteer James Ortiz ended up voicing him too, which was never the original plan."
+  ],
+  "Psycho": [
+      "Alfred Hitchcock tried to buy up as many copies of the original novel as he could to keep the twist secret.",
+      "Because it was shot in black and white, the “blood” in the shower scene was chocolate syrup."
+  ],
+  "Raiders of the Lost Ark": [
+      "Tom Selleck was the first choice for Indy but had to turn it down because of his commitment to the TV series Magnum, P.I.",
+      "The famous moment where Indy shoots a sword-swinging attacker was a shortcut: Harrison Ford was sick and suggested skipping the planned whip-versus-sword fight."
+  ],
+  "Rango": [
+      "Instead of recording alone in booths, Johnny Depp and the cast acted out scenes together in costume on a set to inspire the animators.",
+      "It was the first animated feature from effects studio Industrial Light & Magic, and it won the Oscar for Best Animated Feature."
+  ],
+  "Real Steel": [
+      "It’s based on a 1956 Richard Matheson short story called “Steel,” which was also turned into an episode of The Twilight Zone.",
+      "Boxing champion Sugar Ray Leonard helped choreograph the robot fights, and full-size working robots were built for close-up scenes."
+  ],
+  "Reservoir Dogs": [
+      "Harvey Keitel loved the script so much that he signed on as co-producer, helping Quentin Tarantino raise a bigger budget.",
+      "Quentin Tarantino cast himself as Mr. Brown, who talks through the opening diner chat."
+  ],
+  "Rio": [
+      "Director Carlos Saldanha was born in Rio de Janeiro and wanted to show his hometown on screen.",
+      "The song Real in Rio was nominated for the Academy Award for Best Original Song."
+  ],
+  "Sinners": [
+      "It earned 16 Oscar nominations, breaking the record of 14 shared by All About Eve, Titanic and La La Land.",
+      "Michael B. Jordan plays both twin brothers, Smoke and Stack, sharing the screen with himself throughout the film."
+  ],
+  "Snatch": [
+      "Brad Pitt loved Guy Ritchie’s first film so much that he asked to be in the next one.",
+      "Pitt couldn’t master a London accent, so Ritchie made his character an Irish Traveller with a famously hard-to-understand way of talking."
+  ],
+  "Sonic the Hedgehog": [
+      "After fans disliked Sonic’s look in the first trailer, the studio delayed the film three months to redesign him.",
+      "It set a new record for the biggest opening weekend for a video game movie in the US, beating Detective Pikachu."
+  ],
+  "Sonic the Hedgehog 3": [
+      "Jim Carrey plays two roles: Dr. Robotnik and his grandfather, Gerald Robotnik.",
+      "Keanu Reeves provides the voice of Shadow the Hedgehog."
+  ],
+  "Spider-Man: No Way Home": [
+      "Andrew Garfield spent months publicly denying he was in it, even to friends and family.",
+      "It was the first film released during the pandemic to earn more than $1 billion worldwide."
+  ],
+  "Star Wars: Episode II - Attack of the Clones": [
+      "It was the first big blockbuster shot entirely on digital cameras instead of film, using a Sony HD camera built with Panavision.",
+      "It was the first time Yoda was fully computer-generated; before this he had always been a puppet."
+  ],
+  "Star Wars: Episode III - Revenge of the Sith": [
+      "It was the first Star Wars film to be rated PG-13.",
+      "George Lucas makes a rare on-screen appearance as the blue-faced Baron Papanoida at the opera house."
+  ],
+  "The Amazing Spider-Man 2": [
+      "Shailene Woodley filmed scenes as Mary Jane Watson, but her part was cut from the final film.",
+      "Spider-Man’s suit was redesigned with larger, lens-style eyes to look closer to the classic comic-book version."
+  ],
+  "The Beekeeper": [
+      "Director David Ayer and writer Kurt Wimmer had teamed up years earlier on the police thriller Street Kings.",
+      "Its success led to a sequel, with Indonesian action director Timo Tjahjanto taking over from Ayer."
+  ],
+  "The Equalizer 3": [
+      "The story is set in a Sicilian town, but it was actually filmed on the Amalfi Coast in towns like Atrani and Amalfi.",
+      "Denzel Washington and Dakota Fanning reunite on screen nearly 20 years after Man on Fire, when she was a young child."
+  ],
+  "The Fall Guy": [
+      "Stunt driver Logan Holladay set a Guinness World Record by rolling a car 8.5 times in a single cannon roll.",
+      "It is based on the 1980s TV series starring Lee Majors, who pops up in a cameo."
+  ],
+  "The Fantastic 4: First Steps": [
+      "The team’s home world, Earth-828, is a tribute to co-creator Jack Kirby, whose birthday was August 28.",
+      "The robot H.E.R.B.I.E. was largely a practical puppet on set, operated by a team of puppeteers rather than created only with CGI."
+  ],
+  "The Good, the Bad and the Ugly": [
+      "The bridge built for the big explosion was blown up too early, before the cameras were rolling, so it had to be rebuilt and blown up again.",
+      "The Sad Hill cemetery set in Spain was dug back out and restored by fans decades later, a project captured in the documentary Sad Hill Unearthed."
+  ],
+  "The Gorge": [
+      "The Jeep scene was done for real: Miles Teller and Anya Taylor-Joy did stunts in a Jeep hung off the side of a cliff set.",
+      "The giant gorge is a blend of digital effects and real places, including Norwegian fjord scenery filmed as background plates."
+  ],
+  "The Great Gatsby": [
+      "Jay-Z was an executive producer of the soundtrack, which mixes modern hip-hop with 1920s-style jazz.",
+      "Catherine Martin won two Oscars for it, for both costume design and production design."
+  ],
+  "The Greatest Showman": [
+      "At an early studio workshop to pitch the musical, Hugh Jackman was told not to sing because of stitches in his nose after skin-cancer surgery, but he sang anyway.",
+      "The song This Is Me won the Golden Globe for Best Original Song and was nominated for an Oscar."
+  ],
+  "The Imitation Game": [
+      "Graham Moore’s script topped Hollywood’s Black List of best unproduced screenplays and later won the Oscar for Best Adapted Screenplay.",
+      "Genealogists found that Benedict Cumberbatch is a very distant cousin of Alan Turing, the man he plays."
+  ],
+  "The Magnificent Seven": [
+      "It was composer James Horner’s final film; he died during production, and his friend Simon Franglen finished the score from Horner’s themes.",
+      "It reunites director Antoine Fuqua with Denzel Washington and Ethan Hawke, who all worked together on Training Day."
+  ],
+  "The Matrix Resurrections": [
+      "It was the first Matrix film directed by Lana Wachowski without her sister Lilly.",
+      "Keanu Reeves and Carrie-Anne Moss really jumped off a skyscraper on wires about 19 or 20 times to get the perfect morning light."
+  ],
+  "The Maze Runner": [
+      "Director Wes Ball got the job after Fox saw Ruin, his animated short film, and this became his first feature.",
+      "The Glade and much of the movie were filmed near Baton Rouge, Louisiana."
+  ],
+  "The Princess Diaries": [
+      "This was Anne Hathaway’s first movie role.",
+      "Anne Hathaway’s fall on the school bleachers wasn’t planned; director Garry Marshall liked the real slip so much he kept it in."
+  ],
+  "The Pursuit of Happyness": [
+      "The misspelled “Happyness” comes from a sign on the wall of the real Chris Gardner’s son’s daycare center.",
+      "Will Smith’s son Jaden made his film debut playing his son, and the real Chris Gardner walks past them in a cameo near the end."
+  ],
+  "The Tomorrow War": [
+      "It was meant for cinemas, but during the pandemic Amazon bought it for a reported $200 million and released it on Prime Video.",
+      "It was director Chris McKay’s first live-action movie; he previously directed The LEGO Batman Movie."
+  ],
+  "Transformers One": [
+      "It is the first fully computer-animated Transformers movie made for theaters.",
+      "Chris Hemsworth voices the young Optimus Prime, a role long tied to voice actor Peter Cullen."
+  ],
+  "Van Helsing": [
+      "The opening scene is in black and white as a tribute to Universal’s classic monster movies of the 1930s.",
+      "Hugh Jackman also voiced the hero in an animated prequel, The London Assignment, released alongside the film."
+  ],
+  "Wake Up Dead Man: A Knives Out Mystery": [
+      "Rian Johnson took the name from a U2 song, saying one of its lyrics always sounded like a great title for a creepy murder mystery.",
+      "Though the story is set in a small town in upstate New York, it was filmed in the UK."
+  ],
+  "X-Men: Days of Future Past": [
+      "Quicksilver’s slow-motion kitchen rescue is set to Jim Croce’s 1973 song “Time in a Bottle.”",
+      "The story adapts a two-part 1981 comic storyline by Chris Claremont and John Byrne."
   ]
 };
