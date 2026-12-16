@@ -2181,5 +2181,361 @@ window.FLICKLE_CURATED_FACTS = {
   "X-Men: Days of Future Past": [
       "Quicksilver’s slow-motion kitchen rescue is set to Jim Croce’s 1973 song “Time in a Bottle.”",
       "The story adapts a two-part 1981 comic storyline by Chris Claremont and John Byrne."
+  ],
+  "50 First Dates": [
+      "The first script was a drama set in Seattle called “50 First Kisses.” The story moved to Hawaii, and the title changed because marketing thought “kisses” would put off male viewers.",
+      "Jocko was played by Sivuqaq, a real Pacific walrus from Six Flags in California. His famous vomit gag was added with computer effects."
+  ],
+  "A Man Called Otto": [
+      "Tom Hanks’s youngest son, Truman Hanks, plays the younger version of his dad’s character in flashbacks. It was his first acting role after working behind the camera.",
+      "It’s an English-language remake of a 2015 Swedish film, which was based on Fredrik Backman’s bestselling novel about a grumpy widower."
+  ],
+  "A Working Man": [
+      "Sylvester Stallone co-wrote the screenplay with director David Ayer, adapting a novel he had bought the rights to years earlier and once planned as a TV series.",
+      "The book’s author, Chuck Dixon, is a longtime comic writer best known for co-creating the Batman villain Bane."
+  ],
+  "Angels & Demons": [
+      "After church officials refused to let the crew film inside key Vatican and Rome locations, a replica of St. Peter’s Square was built in the parking lot of a racetrack near Los Angeles.",
+      "Crew members posing as tourists photographed the Sistine Chapel’s frescoes and floors so the chapel could be recreated for the film."
+  ],
+  "Bad Boys: Ride or Die": [
+      "Michael Bay, who directed the first two films in the series, makes a cameo as an annoyed driver at the wheel of the classic black Porsche Mike drove in the original.",
+      "TikTok star Khaby Lame pops up as a pedestrian in the scene where Marcus wanders into traffic."
+  ],
+  "Blade Runner 2049": [
+      "Harrison Ford accidentally punched Ryan Gosling in the face while filming a fight scene. Ford apologized right away, and Gosling later called it a rite of passage.",
+      "Cinematographer Roger Deakins finally won his first Oscar for this film, on his 14th nomination, ending one of the longest losing streaks in Academy history."
+  ],
+  "Bram Stoker's Dracula": [
+      "Francis Ford Coppola replaced his effects team when they pushed for digital tricks, handing the job to his son Roman, who used old-fashioned in-camera effects like reverse motion and forced perspective.",
+      "Coppola decided the costumes would act as the sets, and Japanese designer Eiko Ishioka’s lavish outfits won the Oscar for Best Costume Design."
+  ],
+  "Brave": [
+      "Merida’s wild red hair was built from about 1,500 hand-sculpted curls, and Pixar had to rebuild its hair simulation tools to make them bounce.",
+      "Brenda Chapman became Pixar’s first female director on this film, and its win made her the first woman to receive the Oscar for Best Animated Feature."
+  ],
+  "Captain America: The First Avenger": [
+      "To make pre-serum Steve look scrawny, effects artists digitally shrank Chris Evans and sometimes put his head on the body of slim British actor Leander Deeny.",
+      "Chris Evans turned the role down a few times, nervous about signing a long Marvel contract, before talks with friends and family changed his mind."
+  ],
+  "Challengers": [
+      "Former pro Brad Gilbert, who was also coaching Coco Gauff at the time, trained the three lead actors and choreographed the on-court matches.",
+      "Trent Reznor and Atticus Ross won the Golden Globe for Best Original Score for its pulsing techno soundtrack."
+  ],
+  "Cinderella": [
+      "The Swarovski crystal glass slippers didn’t fit any human foot, so Lily James wore leather shoes that were digitally turned into glass slippers.",
+      "Lily James’s ball gown corset was laced so tight that she mostly ate soup on those shooting days so food wouldn’t get stuck."
+  ],
+  "Creed II": [
+      "The young Russian fighter is played by Florian Munteanu, a real heavyweight boxer from Germany with a long amateur record before he started acting.",
+      "Dolph Lundgren returned as Ivan Drago more than 30 years after Rocky IV, and Brigitte Nielsen also came back as Drago’s former wife Ludmilla."
+  ],
+  "Creed III": [
+      "It was Michael B. Jordan’s first time directing, and he drew on anime like Naruto and Dragon Ball Z to design the boxing fights.",
+      "It was billed as the first sports movie ever shot with IMAX-certified cameras."
+  ],
+  "Dead Poets Society": [
+      "Director Peter Weir shot the film in story order at St. Andrew’s School in Delaware, so the young cast’s friendships could grow naturally along with their characters’.",
+      "Screenwriter Tom Schulman won the Oscar for Best Original Screenplay. He based the teacher partly on his own inspiring English teacher, Samuel Pickering."
+  ],
+  "Enola Holmes": [
+      "Millie Bobby Brown’s older sister Paige introduced her to Nancy Springer’s books, and the sisters then produced the film through their family company.",
+      "Arthur Conan Doyle’s estate sued, arguing that a warm, emotional Sherlock came only from his still-copyrighted later stories. The case was settled."
+  ],
+  "Extraction": [
+      "A roughly 12-minute chase and fight was built to look like one unbroken shot, with director Sam Hargrave strapped to the hood of a car holding the camera.",
+      "Netflix said 99 million households watched it in its first four weeks, making it the most-watched Netflix original film at the time."
+  ],
+  "Flushed Away": [
+      "It was Aardman’s first fully computer-animated feature. The clay animation studio switched mainly because so many scenes involve water, which is very hard to fake in stop-motion.",
+      "Hugh Jackman and Kate Winslet voice the two rat heroes, while Ian McKellen plays the villainous Toad."
+  ],
+  "Furiosa: A Mad Max Saga": [
+      "Anya Taylor-Joy has only about 30 lines of dialogue in the whole film. George Miller said too much talking tends to slow things down.",
+      "One huge chase sequence, nicknamed “Stairway to Nowhere,” took 78 days to shoot, with around 200 crew members working on it daily."
+  ],
+  "Ghosted": [
+      "Scarlett Johansson was originally set to star opposite Chris Evans, but she left the project and Ana de Armas stepped in.",
+      "Despite harsh reviews, Apple said it became the most-watched film debut in Apple TV+ history."
+  ],
+  "Gladiator II": [
+      "Many wide shots of the flooded Colosseum battle were filmed dry on a giant arena set in Malta, with the water and sharks added digitally afterward.",
+      "The charging rhino was a practical rig on wheels carrying a real rider, which effects artists later covered with a computer-made rhino."
+  ],
+  "Green Book": [
+      "Viggo Mortensen gained about 45 pounds to play Tony Lip, adding weight both before and during filming.",
+      "Composer Kris Bowers spent about three months teaching Mahershala Ali piano, and Bowers’ own hands appear in many of the close-up playing shots."
+  ],
+  "Greyhound": [
+      "Tom Hanks wrote the screenplay himself, adapting C.S. Forester’s 1955 novel “The Good Shepherd,” a book he’d picked up as a used copy.",
+      "Much of it was filmed aboard the USS Kidd, a real World War II destroyer kept as a museum ship on the Mississippi River in Baton Rouge."
+  ],
+  "Grown Ups": [
+      "After the box office came in strong, Adam Sandler thanked his four main co-stars by buying each of them a brand-new Maserati.",
+      "Adam Sandler’s real wife and two daughters appear in small roles as a local family."
+  ],
+  "Grown Ups 2": [
+      "It was the first sequel of Adam Sandler’s long movie career.",
+      "The story is set in a Connecticut town, but most of it was filmed in the seaside towns of Swampscott and Marblehead, Massachusetts."
+  ],
+  "Hamnet": [
+      "Real-life brothers share the screen: Jacobi Jupe plays Shakespeare’s son, while his older brother Noah plays the actor performing Hamlet on stage.",
+      "It won the People’s Choice Award at the Toronto International Film Festival, making Chloé Zhao the first director to win that prize twice."
+  ],
+  "Harry Potter and the Goblet of Fire": [
+      "It was the first film in the series to be rated PG-13 in the US, thanks to its scarier fantasy action.",
+      "Daniel Radcliffe learned to scuba dive for the underwater task and logged over 41 hours beneath the surface during filming."
+  ],
+  "Harry Potter and the Half-Blood Prince": [
+      "It was finished and set for November 2008, but Warner Bros. pushed it to July 2009 to guarantee a big summer hit, much to fans’ dismay.",
+      "Bruno Delbonnel’s camerawork earned the only Best Cinematography Oscar nomination in the whole Harry Potter series."
+  ],
+  "Harry Potter and the Order of the Phoenix": [
+      "Evanna Lynch won the role of Luna Lovegood through an open casting call, beating around 15,000 other hopefuls.",
+      "The meowing kittens on Umbridge’s decorative plates were real kittens, filmed playing in front of a blue screen and added to the plates later."
+  ],
+  "Havoc": [
+      "Though set in a snowy American city, it was shot almost entirely in South Wales, with Cardiff streets dressed up as a wintry US city lined with American police cars.",
+      "Filming wrapped in 2021, but scheduling clashes and the Hollywood strikes delayed reshoots, so it took nearly four years to reach Netflix."
+  ],
+  "Hotel Transylvania": [
+      "It was the first feature film directed by Genndy Tartakovsky, creator of “Dexter’s Laboratory” and “Samurai Jack.” He was the sixth director attached to the project.",
+      "It opened with $42.5 million in North America, setting a new record for the biggest September opening weekend at the time."
+  ],
+  "Hotel Transylvania 3: Summer Vacation": [
+      "Director Genndy Tartakovsky got the idea for a monster cruise while on a real cruise with his own family.",
+      "The giant music-loving Kraken is voiced by singer Joe Jonas, who also sings in the film."
+  ],
+  "How to Train Your Dragon 2": [
+      "It won the Golden Globe for Best Animated Feature, the first Golden Globe win for DreamWorks Animation.",
+      "Kit Harington, Jon Snow on Game of Thrones, voices Eret, the dragon trapper."
+  ],
+  "In Time": [
+      "It was cinematographer Roger Deakins’ first feature shot on digital cameras; he chose the Arri Alexa because the film had so many night scenes.",
+      "Sci-fi writer Harlan Ellison sued, claiming it copied his short story “Repent, Harlequin!” Said the Ticktockman, but he dropped the case after actually watching the film."
+  ],
+  "Jurassic World": [
+      "It became the first film ever to earn over $500 million worldwide in a single opening weekend.",
+      "Bryce Dallas Howard did her dinosaur-escape sprints in high heels, a choice she has defended in many interviews since."
+  ],
+  "Just Go with It": [
+      "It’s a loose remake of the 1969 comedy Cactus Flower, which was based on a Broadway play adapted from a French one.",
+      "The Hawaii resort scenes were shot at the Grand Wailea on Maui, with more filming on Kauai."
+  ],
+  "Kingsman: The Secret Service": [
+      "Colin Firth trained for around six months and reportedly did about 80 percent of his own stunts, including much of the famous church fight.",
+      "Mark Hamill plays a kidnapped professor, a nod to the original comic, where the kidnapped celebrity was Mark Hamill himself."
+  ],
+  "Kong: Skull Island": [
+      "The giant ape stands 104 feet tall here, far bigger than earlier versions, and much of the island scenery was filmed in Vietnam’s Ha Long Bay and Ninh Binh.",
+      "Movement expert Terry Notary performed the ape’s body motion capture, while Toby Kebbell provided facial reference for its expressions."
+  ],
+  "Kung Fu Panda 4": [
+      "Jack Black’s band Tenacious D recorded a hard-rock cover of Britney Spears’s “...Baby One More Time” for the closing credits.",
+      "Viola Davis voices the shape-shifting villain, her first-ever animated voice role."
+  ],
+  "Life Is Beautiful": [
+      "Roberto Benigni drew partly on his own father, who spent two years in a Nazi camp, as well as on a survivor’s memoir.",
+      "Benigni became the first actor to win the Best Actor Oscar for a non-English performance, and earlier that night he climbed over the seats on his way to the stage."
+  ],
+  "Lightyear": [
+      "Sox the robot cat is voiced by Pixar story artist and director Peter Sohn, who was recording the role as a placeholder before he was officially cast.",
+      "Buzz is voiced by Chris Evans instead of Tim Allen because this is meant to be the sci-fi movie that made Andy want a Buzz Lightyear toy."
+  ],
+  "Little Women": [
+      "Jo and Laurie swap clothes on purpose: costume designer Jacqueline Durran had them share pieces, like a spotted waistcoat, to show how close they are. Her costumes won an Oscar.",
+      "Florence Pugh earned an Oscar nomination for Best Supporting Actress for playing Amy."
+  ],
+  "Maleficent: Mistress of Evil": [
+      "Harris Dickinson took over the role of Prince Phillip from Brenton Thwaites, who played him in the first film.",
+      "Michelle Pfeiffer joined the cast as Queen Ingrith, Prince Phillip’s mother, a brand-new character created for this sequel."
+  ],
+  "Meet Joe Black": [
+      "It’s a loose remake of the 1934 film Death Takes a Holiday, and a shortened TV and airline cut was credited to the pseudonym Alan Smithee after the director disowned it.",
+      "It was one of the few films showing the first trailer for Star Wars: Episode I, and some fans bought tickets just to see the trailer, then left."
+  ],
+  "Meg 2: The Trench": [
+      "It takes its subtitle and some ideas from The Trench, the second book in Steve Alten’s giant-shark novel series, though the plot goes its own way.",
+      "Co-star Wu Jing is one of China’s biggest action stars, known for directing and starring in the blockbuster Wolf Warrior films."
+  ],
+  "Men in Black II": [
+      "The climax was originally set at the World Trade Center, and it had to be reworked after the September 11 attacks while the film was still in production.",
+      "Michael Jackson asked to be in the sequel but refused to play an alien, so the director wrote him a cameo begging to become Agent M."
+  ],
+  "Minions: The Rise of Gru": [
+      "A TikTok trend called #Gentleminions saw groups of teens showing up to screenings in suits, and Universal even acknowledged it publicly.",
+      "Michelle Yeoh voices Master Chow, the kung fu teacher who trains Kevin, Stuart and Bob."
+  ],
+  "Mission: Impossible - The Final Reckoning": [
+      "Tom Cruise set a Guinness World Record for the most burning parachute jumps by one person while filming a stunt.",
+      "For the biplane scenes, Cruise really clung to the wings while the plane flew upside down, and the pilot wore a green suit so he could be erased later."
+  ],
+  "One Battle After Another": [
+      "It won Best Picture at the Oscars and gave Paul Thomas Anderson his first Academy Awards after many nominations across his career.",
+      "Much of it was shot in VistaVision, a widescreen film format from the 1950s, and some theaters even projected it in that format."
+  ],
+  "Pirates of the Caribbean: On Stranger Tides": [
+      "UK financial filings later revealed it cost about $379 million even after tax credits, making it the most expensive movie ever made at the time.",
+      "Penélope Cruz was pregnant during filming, so her look-alike younger sister Mónica stepped in as a body double for some shots."
+  ],
+  "Predator: Badlands": [
+      "It’s the first film in the franchise with a Predator as the main hero. A linguist built a full Yautja language for it, with an alphabet, grammar and dictionary.",
+      "Elle Fanning plays two different androids, the cheerful Thia and her much colder “sister” Tessa."
+  ],
+  "Prometheus": [
+      "The opening scene was filmed at Dettifoss in Iceland, one of the most powerful waterfalls in Europe.",
+      "The alien pyramid set at Pinewood Studios was so huge that some crew members reportedly got lost inside it."
+  ],
+  "Shang-Chi and the Legend of the Ten Rings": [
+      "Back in 2014, years before he was cast, Simu Liu tweeted at Marvel asking when they would make a movie with an Asian American hero.",
+      "The famous runaway bus fight was mostly filmed on a soundstage in Australia, with real San Francisco streets added outside the windows."
+  ],
+  "Shrek the Third": [
+      "It opened with $121.6 million in North America, the biggest debut ever for an animated film at the time.",
+      "Justin Timberlake voices the teenage Artie, and Monty Python’s Eric Idle plays the wizard Merlin, alongside fellow Python John Cleese as King Harold."
+  ],
+  "Sing": [
+      "The soundtrack packs in more than 60 well-known pop songs, from Frank Sinatra to Taylor Swift.",
+      "Writer-director Garth Jennings also voices Miss Crawly, the elderly iguana assistant with the glass eye."
+  ],
+  "Sleepy Hollow": [
+      "The whole village was built from scratch on an estate in Hambleden, England, and the sets won the Oscar for Best Art Direction.",
+      "Stuntman Ray Park, Darth Maul in Star Wars, played the Headless Horseman in many scenes while wearing a blue mask that was digitally erased."
+  ],
+  "Sonic the Hedgehog 2": [
+      "It opened to about $72 million in the US, the biggest opening weekend ever for a video game movie at the time.",
+      "Tails is voiced by Colleen O’Shaughnessey, who had already voiced the character in the Sonic video games and cartoons."
+  ],
+  "Spider-Man 3": [
+      "Sam Raimi had already finished the script when producer Avi Arad pushed him to add Venom. Arad later said he’d take the blame for that choice.",
+      "Sony put its budget at $258 million, which made it the most expensive film ever made at the time."
+  ],
+  "Spider-Man: Far From Home": [
+      "It became the first Spider-Man movie to earn over $1 billion worldwide, crossing the mark after just 24 days in cinemas.",
+      "J.K. Simmons returns as J. Jonah Jameson in a mid-credits scene, the role he first played in Sam Raimi’s Spider-Man films."
+  ],
+  "Spider-Man: Homecoming": [
+      "To prepare, Tom Holland spent a few days at the Bronx High School of Science, where a student refused to believe he was the new Spider-Man.",
+      "The ferry scene used a full replica boat in Atlanta that could split in half and flood with 40,000 gallons of water in seconds."
+  ],
+  "Split": [
+      "Made for about $9 million, it went on to earn roughly $278 million worldwide.",
+      "James McAvoy’s character is said to have 23 different personalities, but only a handful of them actually appear on screen."
+  ],
+  "Star Wars: Episode I - The Phantom Menace": [
+      "A young Keira Knightley played Padmé’s decoy, Sabé. In full makeup she looked so much like Natalie Portman that their own mothers reportedly couldn’t tell them apart.",
+      "Jar Jar was first planned as an actor in a costume with a digital head, but he ended up fully computer-generated, with Ahmed Best acting on set in a motion-capture suit."
+  ],
+  "Tangled": [
+      "With an estimated budget of $260 million, it was reported to be the most expensive animated film ever made.",
+      "It was the 50th film in Walt Disney Animation Studios’ line of animated features, and it took around six years to make."
+  ],
+  "The Blind Side": [
+      "Sandra Bullock turned down the role three times before meeting the real Leigh Anne Tuohy, and it went on to win her the Oscar for Best Actress.",
+      "Real college football coaches, including Nick Saban and Lou Holtz, appear as themselves during the recruiting scenes."
+  ],
+  "The Da Vinci Code": [
+      "The Louvre let the crew film inside after hours, but the real Mona Lisa couldn’t be lit for filming, so a replica was used.",
+      "Westminster Abbey refused to allow filming, so Lincoln Cathedral stood in for it."
+  ],
+  "The Godfather Part III": [
+      "Winona Ryder was cast as Mary but left the production, so Francis Ford Coppola gave the role to his daughter, Sofia.",
+      "Robert Duvall didn’t return as Tom Hagen after a pay dispute, so Coppola wrote in a new family lawyer, played by George Hamilton."
+  ],
+  "The Gray Man": [
+      "With a budget of about $200 million, it was reported to be Netflix’s most expensive movie at the time of release.",
+      "It’s based on Mark Greaney’s 2009 novel, the first in a long-running series of spy thrillers about the same assassin."
+  ],
+  "The Help": [
+      "Octavia Spencer inspired the character of Minny in Kathryn Stockett’s novel and voiced her in the audiobook before winning an Oscar for playing her.",
+      "The small Mississippi city of Greenwood stood in for 1960s Jackson, where the story is set."
+  ],
+  "The Hobbit: The Desolation of Smaug": [
+      "Benedict Cumberbatch didn’t just voice Smaug; he wore a motion-capture suit and crawled around the floor so the animators could copy his movements.",
+      "Tauriel, the elf played by Evangeline Lilly, doesn’t appear in Tolkien’s book; the filmmakers created her for the movies."
+  ],
+  "The Hunger Games: Mockingjay - Part 1": [
+      "Jennifer Lawrence was so nervous about singing “The Hanging Tree” that she cried on set, yet the song debuted at No. 12 on the Billboard Hot 100.",
+      "Lorde curated the soundtrack, and her song “Yellow Flicker Beat” earned a Golden Globe nomination for Best Original Song."
+  ],
+  "The Idea of You": [
+      "The boy band’s songs were co-written by Savan Kotecha, the hitmaker behind songs for One Direction and Ariana Grande.",
+      "Nicholas Galitzine sang the lead vocals on the band’s songs himself, flying to Sweden to record them."
+  ],
+  "The Intern": [
+      "It was first planned at Paramount with Tina Fey and Michael Caine in the lead roles before Anne Hathaway and Robert De Niro took over.",
+      "The start-up’s airy office was filmed in Brooklyn’s Red Hook, and its boss rides a bike around the floor."
+  ],
+  "The Jungle Book": [
+      "Neel Sethi, who plays Mowgli, was the only live actor on screen; every animal around him was created by computer.",
+      "Despite its lush jungle setting, it was filmed on stages in downtown Los Angeles, and it won the Oscar for Best Visual Effects."
+  ],
+  "The Longest Yard": [
+      "Burt Reynolds, who starred as the quarterback in the original version, comes back here as the team’s coach.",
+      "Former NFL stars Michael Irvin, Brian Bosworth and Bill Romanowski joined pro wrestlers like Stone Cold Steve Austin and Bill Goldberg in the cast."
+  ],
+  "The Meg": [
+      "Disney bought the film rights to Steve Alten’s giant-shark novel back in the 1990s, but it took nearly 20 years and several studios to reach cinemas.",
+      "Jason Statham was a competitive diver on Britain’s national team and represented England at the 1990 Commonwealth Games."
+  ],
+  "The Ministry of Ungentlemanly Warfare": [
+      "It’s based on a real secret WWII mission, Operation Postmaster, which is said to have inspired Ian Fleming’s James Bond novels. Fleming even appears as a character.",
+      "Though the mission took place off West Africa, the movie was filmed in Antalya, Turkey."
+  ],
+  "The Rip": [
+      "The story grew out of a real Miami police raid that found millions in cash hidden in a stash house, told to director Joe Carnahan by his friend who led the squad.",
+      "To prepare, Matt Damon and Ben Affleck each spent time in Miami with real police officers, and Damon based his character on one he rode along with."
+  ],
+  "The Transporter": [
+      "In the US, Hong Kong action veteran Corey Yuen is credited as director, with Louis Leterrier credited as artistic director. Yuen also choreographed the fights.",
+      "Jason Statham did nearly all of his own stunts, including the car chases, the scuba diving scenes and the fights."
+  ],
+  "The Witch": [
+      "Robert Eggers built much of the dialogue from real 17th-century diaries, court records and prayer books, so the family speaks in period English.",
+      "It was Eggers’s first feature film, and it won him the directing award at the Sundance Film Festival."
+  ],
+  "Thor: Love and Thunder": [
+      "Chris Hemsworth’s twin sons play young Thor, and his daughter India appears as the girl named Love.",
+      "Natalie Portman took her Mjolnir prop home to practise her hammer moves for the stunts."
+  ],
+  "Thor: The Dark World": [
+      "For the surprise Captain America moment, Tom Hiddleston first acted the scene in the costume himself, and Chris Evans later copied his performance.",
+      "The big final battle was filmed at the Old Royal Naval College in Greenwich, London, which got to play itself for once."
+  ],
+  "Venom": [
+      "Tom Hardy said he took the role largely because his young son was a huge fan, and he liked making a film his kids could watch.",
+      "Tom Hardy voices the alien himself, but sound designer Brad Venable added its growls and pained noises, and their voices were blended on some lines."
+  ],
+  "Venom: Let There Be Carnage": [
+      "Andy Serkis, famous for playing Gollum, directed it after the first film’s director was busy making “Zombieland: Double Tap.”",
+      "Tom Hardy shares the story credit with writer Kelly Marcel and also served as a producer."
+  ],
+  "Venom: The Last Dance": [
+      "Kelly Marcel had written all three Venom films, and this was her first time directing, working from a story she shaped with Tom Hardy.",
+      "Filming in Spain was halted for months by the 2023 actors’ strike before the crew could finish."
+  ],
+  "Wanted": [
+      "It was the first English-language film from Russian director Timur Bekmambetov, who was hired partly because of his stylish hit Night Watch.",
+      "The movie needed more than 800 visual effects shots, including the huge train derailment sequence."
+  ],
+  "Wonder": [
+      "Jacob Tremblay’s facial prosthetics took about an hour and a half to apply each day, and the makeup earned an Oscar nomination.",
+      "Author R.J. Palacio wrote the original novel after her son reacted to a child with a facial difference outside an ice cream shop."
+  ],
+  "Wonder Woman": [
+      "Gal Gadot was about five months pregnant during reshoots. The costume team cut out the front of her outfit and replaced it with green fabric to fix in post.",
+      "It became the highest-grossing live-action film ever directed by a woman at the time, with Patty Jenkins behind the camera."
+  ],
+  "Wonder Woman 1984": [
+      "Lynda Carter, TV’s Wonder Woman from the 1970s, makes a surprise appearance in a mid-credits scene as the Amazon warrior Asteria.",
+      "It opened in theaters and on HBO Max on the same day, and Warner Bros. then used that plan for its whole 2021 slate."
+  ],
+  "Wonka": [
+      "Hugh Grant’s tiny Oompa-Loompa is fully computer-generated, built from his performance, while a puppet stood in on set for the other actors.",
+      "The chocolate teacup Willy Wonka bites into was completely edible, and the team made six of them so they could do several takes."
+  ],
+  "xXx": [
+      "The production asked the Czech Air Force to borrow two fighter jets for the Prague finale and was reportedly told it could use the entire fleet.",
+      "Skateboarder Tony Hawk and BMX rider Mat Hoffman have cameos, added to give the hero’s extreme sports world real credibility."
   ]
 };

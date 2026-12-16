@@ -194,3 +194,8 @@ Original prompt: i think the problem might still exist on mobile, can you check 
   - Why: the picker recalculated answers from the movie list on every load, so adding one movie to the answer pool would have changed ~half of all archive answers (310 of 610 days in a test). The server stores archive guesses but not answers.
   - Verified locally: all 610 dates give the same answer as the live site; adding a test movie moved 0 locked days; archive page loads for 5 sample dates matched live flickle.io.
   - Future dates in the list can be edited freely to add new movies or remove repeats; past dates must never be edited.
+
+- Flickle Facts + movie refresh + no-repeat schedule (December 16):
+  - Every daily answer through 2027-12-31 now has hand-written facts (2 per title) in `flickle-facts-data.js`; previously 89 planned answers fell back to generated stat lines.
+  - Added 120 films released June 2025 to early December 2026 (guessable; inline MOVIES + `data/flickle-movies.json`). TMDB vote/popularity fields are 0 for these (TMDB blocked lookups), so they don't qualify for the answer pool yet.
+  - Replaced 252 future scheduled days (2026-12-17 onward) whose movie had been an answer within the previous 365 days. Replacements use `pickWeightedMovie` on the same answer pool (seasonal boost included), preferring never-used movies. All 380 future days are now distinct; no past day changed; all locked days verified to resolve correctly.
