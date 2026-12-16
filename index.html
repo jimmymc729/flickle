@@ -2626,6 +2626,35 @@
       font-weight: 700;
       color: #ffe084;
     }
+    .correct-pop-rank {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      max-width: 100%;
+      margin-top: 14px;
+      padding: 10px 22px 12px;
+      border-radius: 16px;
+      border: 2px solid #ffe084;
+      background: rgba(255, 224, 132, 0.12);
+      box-shadow: 0 0 28px rgba(255, 224, 132, 0.28);
+      animation: correct-pop-check 600ms cubic-bezier(0.18, 1.6, 0.4, 1) 420ms both;
+    }
+    .correct-pop-rank span {
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #ffe084;
+      color: #1a1405;
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .correct-pop-rank b {
+      font-size: clamp(1.1rem, 4.6vw, 1.35rem);
+      font-weight: 900;
+      color: #fff3cf;
+    }
     .correct-pop-confetti {
       position: absolute;
       left: 50%;
@@ -3677,8 +3706,8 @@
     const HINT_POINTS_NEAR = 1;
     const HINT_POINT_COST = 50;
     const HINTS_MAX_PER_GAME = 3;
-    const WIN_REVEAL_HOLD_MS = 2400;
-    const CORRECT_POP_MS = 2100;
+    const WIN_REVEAL_HOLD_MS = 3000;
+    const CORRECT_POP_MS = 2700;
     const WIN_REVEAL_SCROLL_DELAY_MS = 220;
     const ANSWER_MIN_VOTES = 700;
     const ANSWER_MIN_RATING = 6.0;
@@ -13815,10 +13844,12 @@
           <div class="correct-pop-word"></div>
           <div class="correct-pop-title"></div>
           <div class="correct-pop-score"></div>
+          <div class="correct-pop-rank"><span>Your rank</span><b></b></div>
         </div>`;
       pop.querySelector(".correct-pop-word").textContent = word;
       pop.querySelector(".correct-pop-title").textContent = title;
       pop.querySelector(".correct-pop-score").textContent = score;
+      pop.querySelector(".correct-pop-rank b").textContent = getFlickleRank(guessCount, true);
       if (!prefersReducedMotion()) {
         const confetti = pop.querySelector(".correct-pop-confetti");
         const colours = ["#82e6a0", "#ffe084", "#f5f8ff", "#72e6b0", "#ff8fa3", "#8fc7ff"];
