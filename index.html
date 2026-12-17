@@ -142,7 +142,7 @@
       right: 16px;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 2px;
       color: #d5d8df;
       font-size: 1rem;
       user-select: none;
@@ -154,8 +154,8 @@
       cursor: pointer;
       font: inherit;
       line-height: 1;
-      width: 34px;
-      height: 34px;
+      width: 44px;
+      height: 44px;
       border-radius: 999px;
       display: grid;
       place-items: center;
@@ -1028,6 +1028,63 @@
       font-size: 0.8rem;
       color: #9fb0d7;
     }
+    .consent-banner .consent-status {
+      display: none;
+    }
+    .consent-btn {
+      min-height: 40px;
+    }
+    /* Leave room to scroll the page clear of the cookie banner. */
+    body.consent-open .canvas {
+      padding-bottom: 170px;
+    }
+    @media (max-width: 520px) {
+      .consent-banner {
+        padding: 10px 12px 12px;
+        gap: 6px;
+      }
+      .consent-banner-title {
+        font-size: 0.74rem;
+      }
+      .consent-banner-text {
+        font-size: 0.8rem;
+        line-height: 1.35;
+      }
+      .consent-banner-actions {
+        flex-wrap: nowrap;
+        gap: 6px;
+        margin-top: 2px;
+      }
+      .consent-btn {
+        flex: 1 1 auto;
+        padding: 6px 10px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+      }
+    }
+    /* Short phones with the cookie banner up: shrink the start screen so PLAY stays visible. */
+    @media (max-height: 760px) {
+      body.consent-open .intro {
+        margin-top: 4px;
+      }
+      body.consent-open .logo-wrap {
+        margin-bottom: 8px;
+      }
+      body.consent-open .brand-logo {
+        max-width: 230px;
+      }
+      body.consent-open .play-btn {
+        margin-top: 14px;
+      }
+    }
+    @media (max-height: 620px) {
+      body.consent-open .brand-logo {
+        max-width: 170px;
+      }
+      body.consent-open .play-btn {
+        margin-top: 10px;
+      }
+    }
 
     .canvas {
       display: grid;
@@ -1238,8 +1295,8 @@
       top: 50%;
       transform: translateY(-50%);
       border: none;
-      min-width: 72px;
-      height: 36px;
+      min-width: 76px;
+      height: 40px;
       border-radius: 999px;
       background: linear-gradient(180deg, #e7ebf4, #d2d8e8);
       color: #2f3953;
@@ -1463,7 +1520,7 @@
     }
 
     .helper {
-      margin: 10px 0 0;
+      margin: 12px 0 0;
       color: #b2b6c4;
       font-weight: 500;
       font-size: 0.95rem;
@@ -1488,7 +1545,7 @@
 
     .status {
       min-height: 22px;
-      margin: 10px 0;
+      margin: 6px 0 8px;
       color: #c8ccda;
       font-size: 0.95rem;
     }
@@ -1532,7 +1589,7 @@
     }
 
     .legend {
-      margin: 4px auto 12px;
+      margin: 2px auto 14px;
       width: fit-content;
       display: flex;
       gap: 8px;
@@ -1553,7 +1610,7 @@
     .legend-chip.hit { background: #38874f; }
 
     .hint-panel {
-      margin: 2px auto 9px;
+      margin: 0 auto 14px;
       width: 100%;
       max-width: 420px;
       border: 1px solid rgba(143, 123, 255, 0.3);
@@ -1630,8 +1687,8 @@
       font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.25px;
-      padding: 5px 12px;
-      min-height: 30px;
+      padding: 6px 14px;
+      min-height: 38px;
       border-radius: 999px;
       cursor: pointer;
       transition: transform 120ms ease, filter 140ms ease, opacity 140ms ease, box-shadow 180ms ease, border-color 180ms ease;
@@ -2950,7 +3007,7 @@
         border-radius: 0;
         overflow: visible;
       }
-      .top-icons { right: 10px; gap: 9px; }
+      .top-icons { right: 4px; gap: 0; }
       .canvas { padding-bottom: calc(14px + var(--safe-bottom)); }
       .stage { padding-top: 10px; }
       .guess-input { font-size: 1rem; }
@@ -3980,6 +4037,7 @@
       if (!els.consentBanner) return;
       const needsChoice = !normalizeConsentChoice(consentChoice);
       els.consentBanner.classList.toggle("on", needsChoice);
+      document.body.classList.toggle("consent-open", needsChoice);
       if (els.consentStatus) {
         const label = consentChoice === "all"
           ? "Current choice: Accept all."
