@@ -1431,6 +1431,36 @@
       font-weight: 800;
       color: #fff3cf;
     }
+    .game.game-done.game-lost .guess-count,
+    .game.game-done.game-lost .status,
+    .game.game-done.game-lost .result-effort {
+      display: none;
+    }
+    .done-header.lost .done-score {
+      color: #ffd27a;
+    }
+    .done-header.lost .done-check {
+      background: rgba(255, 210, 122, 0.16);
+      border: 2px solid #ffd27a;
+      color: #ffd27a;
+      box-shadow: none;
+    }
+    .done-header.lost .done-rank {
+      border-color: rgba(255, 210, 122, 0.6);
+      background: rgba(255, 210, 122, 0.06);
+    }
+    .done-header.lost .done-rank span {
+      background: rgba(255, 210, 122, 0.85);
+    }
+    .done-sub {
+      margin-top: -4px;
+      color: #c8ccda;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .done-sub:empty {
+      display: none;
+    }
 
     .helper {
       margin: 10px 0 0;
@@ -2727,6 +2757,41 @@
       font-weight: 900;
       color: #fff3cf;
     }
+    .correct-pop.lost {
+      background: radial-gradient(circle at 50% 45%, rgba(58, 44, 18, 0.7), rgba(6, 8, 14, 0.8) 70%);
+    }
+    .correct-pop.lost .correct-pop-check {
+      background: rgba(255, 210, 122, 0.14);
+      border: 3px solid #ffd27a;
+      color: #ffd27a;
+      font-size: 2.6rem;
+      box-shadow: 0 0 40px rgba(255, 210, 122, 0.25);
+    }
+    .correct-pop-kicker {
+      font-size: 0.95rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ffd27a;
+    }
+    .correct-pop.lost .correct-pop-word {
+      margin-top: 8px;
+      font-size: clamp(2.1rem, 9vw, 3.8rem);
+      text-transform: none;
+      color: #fff3cf;
+      text-shadow: 0 3px 0 rgba(120, 88, 20, 0.9), 0 0 34px rgba(255, 210, 122, 0.35);
+      max-width: 16ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .correct-pop.lost .correct-pop-title {
+      color: #ffd27a;
+      font-size: 1.15rem;
+      margin-top: 10px;
+    }
+    .correct-pop.lost .correct-pop-score {
+      color: #e6e8f0;
+    }
     .correct-pop-confetti {
       position: absolute;
       left: 50%;
@@ -3060,7 +3125,8 @@
         <section class="game" id="game">
           <p class="guess-count" id="guess-count"></p>
           <div class="done-header hidden" id="done-header">
-            <div class="done-score"><span class="done-check" aria-hidden="true">✓</span><span id="done-score"></span></div>
+            <div class="done-score"><span class="done-check" id="done-check" aria-hidden="true">✓</span><span id="done-score"></span></div>
+            <div class="done-sub" id="done-sub"></div>
             <div class="done-rank"><span>Your rank</span><b id="done-rank"></b></div>
           </div>
           <form class="guess-form" id="guess-form" autocomplete="off" onsubmit="if(window.__flickleGuessFallback){window.__flickleGuessFallback();} return false;">
@@ -13021,6 +13087,7 @@
           : gameMode === "archive"
             ? `Out of guesses. This archive movie was ${answer.title}.`
             : `Out of guesses. Today's movie was ${answer.title}.`;
+        showLosePop(answer);
         trackAnalyticsEvent("lose_game", getAnalyticsBaseParams({
           guesses_used: state.guesses.length,
           guesses_used_bucket: getGuessNumberBucket(state.guesses.length)
@@ -13151,15 +13218,24 @@
       const showDoneLayout = state.finished && !holdWinReveal && gameMode !== "jam";
       els.game.classList.toggle("game-done", showDoneLayout);
       els.game.classList.toggle("game-won", showDoneLayout && state.won);
+      els.game.classList.toggle("game-lost", showDoneLayout && !state.won);
       const doneHeader = document.getElementById("done-header");
       if (doneHeader) {
-        const showDoneHeader = showDoneLayout && state.won;
-        doneHeader.classList.toggle("hidden", !showDoneHeader);
-        if (showDoneHeader) {
-          document.getElementById("done-score").textContent = used === 1
-            ? "Solved in 1 guess!"
-            : `Solved in ${used}/${MAX_GUESSES}`;
-          document.getElementById("done-rank").textContent = getFlickleRank(used, true);
+        doneHeader.classList.toggle("hidden", !showDoneLayout);
+        doneHeader.classList.toggle("lost", showDoneLayout && !state.won);
+        if (showDoneLayout) {
+          document.getElementById("done-check").textContent = state.won ? "✓" : "🎬";
+          document.getElementById("done-score").textContent = !state.won
+            ? "Out of guesses"
+            : used === 1
+              ? "Solved in 1 guess!"
+              : `Solved in ${used}/${MAX_GUESSES}`;
+          document.getElementById("done-sub").textContent = state.won
+            ? ""
+            : gameMode === "daily" && !customMode
+              ? "Come back tomorrow for a new movie."
+              : "Better luck next time.";
+          document.getElementById("done-rank").textContent = getFlickleRank(used, state.won);
         }
       }
 
@@ -13737,12 +13813,12 @@
               : "Daily Solved";
       } else {
         els.resultLabel.textContent = customMode
-          ? "Challenge Complete"
+          ? "The answer was"
           : gameMode === "archive"
-            ? "Archive Complete"
+            ? "The answer was"
             : gameMode === "jam"
-              ? "Practice Complete"
-              : "Daily Complete";
+              ? "The answer was"
+              : "Today's answer";
       }
       els.resultTitle.textContent = answer.title;
       els.resultMeta.textContent = `${answer.year} • ${answer.genres.join(", ")}`;
@@ -13962,6 +14038,39 @@
           confetti.appendChild(bit);
         }
       }
+      const close = () => {
+        if (!pop.isConnected || pop.classList.contains("leaving")) return;
+        pop.classList.add("leaving");
+        window.setTimeout(() => pop.remove(), 260);
+      };
+      pop.addEventListener("click", close);
+      document.body.appendChild(pop);
+      correctPopTimer = window.setTimeout(() => {
+        correctPopTimer = null;
+        close();
+      }, CORRECT_POP_MS);
+    }
+
+    function showLosePop(movie) {
+      const old = document.querySelector(".correct-pop");
+      if (old) old.remove();
+      if (correctPopTimer) window.clearTimeout(correctPopTimer);
+      const pop = document.createElement("div");
+      pop.className = "correct-pop lost";
+      pop.setAttribute("role", "alert");
+      pop.innerHTML = `
+        <div class="correct-pop-card">
+          <div class="correct-pop-check" aria-hidden="true">🎬</div>
+          <div class="correct-pop-kicker">The answer was</div>
+          <div class="correct-pop-word"></div>
+          <div class="correct-pop-title"></div>
+          <div class="correct-pop-score"></div>
+        </div>`;
+      pop.querySelector(".correct-pop-word").textContent = movie && movie.title ? movie.title : "";
+      pop.querySelector(".correct-pop-title").textContent = movie && movie.year ? String(movie.year) : "";
+      pop.querySelector(".correct-pop-score").textContent = gameMode === "daily" && !customMode
+        ? "Better luck tomorrow!"
+        : "Better luck next time!";
       const close = () => {
         if (!pop.isConnected || pop.classList.contains("leaving")) return;
         pop.classList.add("leaving");
