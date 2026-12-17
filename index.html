@@ -1365,6 +1365,73 @@
       line-height: 1.2;
     }
 
+    /* Finished game: hide the parts only needed while guessing, show a clear score header. */
+    .game.game-done .guess-form,
+    .game.game-done .helper,
+    .game.game-done .legend {
+      display: none;
+    }
+    .game.game-done.game-won .guess-count,
+    .game.game-done.game-won .status {
+      display: none;
+    }
+    .done-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin: 6px 0 18px;
+    }
+    .done-header.hidden {
+      display: none;
+    }
+    .done-score {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: clamp(1.5rem, 6vw, 1.9rem);
+      font-weight: 900;
+      color: #82e6a0;
+      line-height: 1.1;
+    }
+    .done-check {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #82e6a0;
+      color: #0c1a12;
+      font-size: 1.15rem;
+      box-shadow: 0 0 22px rgba(130, 230, 160, 0.4);
+    }
+    .done-rank {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 100%;
+      padding: 7px 16px 7px 8px;
+      border-radius: 999px;
+      border: 2px solid #ffe084;
+      background: rgba(255, 224, 132, 0.1);
+    }
+    .done-rank span {
+      flex: 0 0 auto;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #ffe084;
+      color: #1a1405;
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .done-rank b {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #fff3cf;
+    }
+
     .helper {
       margin: 10px 0 0;
       color: #b2b6c4;
@@ -1870,12 +1937,17 @@
       max-width: 52ch;
     }
     .result-tap-hint {
-      margin-top: 10px;
-      font-size: 0.72rem;
-      color: #8892ac;
-      opacity: 0.54;
+      margin-top: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 224, 132, 0.55);
+      background: rgba(255, 224, 132, 0.1);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ffe7a3;
       letter-spacing: 0.2px;
       display: none;
+      width: fit-content;
     }
     .result-reveal.fact-enabled .result-tap-hint {
       display: block;
@@ -2835,6 +2907,10 @@
       .result-meta {
         text-align: center;
       }
+      .result-tap-hint {
+        margin-left: auto;
+        margin-right: auto;
+      }
       .legend {
         gap: 6px;
       }
@@ -2983,6 +3059,10 @@
 
         <section class="game" id="game">
           <p class="guess-count" id="guess-count"></p>
+          <div class="done-header hidden" id="done-header">
+            <div class="done-score"><span class="done-check" aria-hidden="true">✓</span><span id="done-score"></span></div>
+            <div class="done-rank"><span>Your rank</span><b id="done-rank"></b></div>
+          </div>
           <form class="guess-form" id="guess-form" autocomplete="off" onsubmit="if(window.__flickleGuessFallback){window.__flickleGuessFallback();} return false;">
             <input class="guess-input" id="guess-input" type="text" placeholder="Type a movie title..." aria-label="Movie title guess" />
             <button class="random-start-btn hidden" id="random-start-btn" type="button" aria-label="Play a random first guess">Random Start</button>
@@ -3031,7 +3111,7 @@
                   <div class="result-label" id="result-label">Today's Movie</div>
                   <div class="result-title" id="result-title"></div>
                   <div class="result-meta" id="result-meta"></div>
-                  <div class="result-tap-hint" id="result-tap-hint">Tap card for a Flickle Fact</div>
+                  <div class="result-tap-hint" id="result-tap-hint">💡 Tap for a Flickle Fact</div>
                 </div>
               </div>
               <div class="result-face result-back">
@@ -13068,6 +13148,21 @@
         postGamePanelsAnimated = true;
       }
 
+      const showDoneLayout = state.finished && !holdWinReveal && gameMode !== "jam";
+      els.game.classList.toggle("game-done", showDoneLayout);
+      els.game.classList.toggle("game-won", showDoneLayout && state.won);
+      const doneHeader = document.getElementById("done-header");
+      if (doneHeader) {
+        const showDoneHeader = showDoneLayout && state.won;
+        doneHeader.classList.toggle("hidden", !showDoneHeader);
+        if (showDoneHeader) {
+          document.getElementById("done-score").textContent = used === 1
+            ? "Solved in 1 guess!"
+            : `Solved in ${used}/${MAX_GUESSES}`;
+          document.getElementById("done-rank").textContent = getFlickleRank(used, true);
+        }
+      }
+
       const inputLocked = state.finished || holdWinReveal;
       els.guessInput.disabled = inputLocked;
       if (inputLocked) {
@@ -13659,7 +13754,7 @@
       if (els.resultTapHint) {
         els.resultTapHint.textContent = resultRevealFlipped
           ? "Tap card to return to result"
-          : "Tap card for a Flickle Fact";
+          : "💡 Tap for a Flickle Fact";
       }
       if (state.won) {
         els.resultEffort.classList.add("hidden");
