@@ -5046,7 +5046,7 @@ function resolveApiBaseOrigin(explicitBase) {
             <h3 class="howto-heading">Feedback and Support</h3>
             <p class="howto-text">Want to report a bug, suggest a feature, or request a movie/fact addition? Reach out any time:</p>
             <ul class="howto-list">
-              <li><strong>Email:</strong> support@flickle.io</li>
+              <li><strong>Email:</strong> <a href="mailto:hello@flickle.io">hello@flickle.io</a></li>
               <li><strong>X:</strong> @Flickle_io</li>
               <li><strong>Bluesky:</strong> @Flickle.io</li>
             </ul>
@@ -5090,7 +5090,7 @@ function resolveApiBaseOrigin(explicitBase) {
           </section>
           <section class="howto-section">
             <h3 class="howto-heading">Questions</h3>
-            <p class="howto-text">For privacy questions or requests, contact: support@flickle.io.</p>
+            <p class="howto-text">For privacy questions or requests, contact: hello@flickle.io.</p>
           </section>
           <p class="howto-mini">Last updated: May 17, 2026.</p>
         </div>`,
@@ -5169,7 +5169,7 @@ function resolveApiBaseOrigin(explicitBase) {
           </section>
           <section class="howto-section">
             <h3 class="howto-heading">Contact</h3>
-            <p class="howto-text">Legal or policy questions: support@flickle.io.</p>
+            <p class="howto-text">Legal or policy questions: hello@flickle.io.</p>
           </section>
           <p class="howto-mini">By using Flickle, you agree to these terms. Last updated: May 17, 2026.</p>
         </div>`,
