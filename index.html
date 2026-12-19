@@ -249,6 +249,9 @@
       font-size: 0.88rem;
       line-height: 1.35;
     }
+    .menu-game { display: block; text-decoration: none; }
+    .menu-game .menu-link, .menu-game .menu-note { display: block; }
+    .menu-game:hover .menu-link, .menu-game:focus-visible .menu-link { text-decoration: underline; text-underline-offset: 3px; }
     .toggle-row {
       display: flex;
       justify-content: space-between;
@@ -3148,6 +3151,12 @@
         <p class="menu-note">Replay any past daily puzzle.</p>
         <button id="mode-create" class="menu-link" type="button">Create</button>
         <p class="menu-note">Create a custom movie puzzle link for a friend.</p>
+        <h3 class="menu-heading">More daily puzzles</h3>
+        <a class="menu-game" href="https://connect4game.com/?daily&amp;utm_source=flickle&amp;utm_medium=referral&amp;utm_campaign=menu" target="_blank" rel="noopener"><span class="menu-link">Connect 4: Pop Four</span><span class="menu-note">Line up fours to clear the board.</span></a>
+        <a class="menu-game" href="https://playonlinechess.org/?daily&amp;utm_source=flickle&amp;utm_medium=referral&amp;utm_campaign=menu" target="_blank" rel="noopener"><span class="menu-link">Chess: Last One Standing</span><span class="menu-note">Capture until one piece is left.</span></a>
+        <a class="menu-game" href="https://playonlinecheckers.org/?daily&amp;utm_source=flickle&amp;utm_medium=referral&amp;utm_campaign=menu" target="_blank" rel="noopener"><span class="menu-link">Checkers: Clean Sweep</span><span class="menu-note">Clear every checker off the board.</span></a>
+        <a class="menu-game" href="https://playonlinereversi.com/?daily&amp;utm_source=flickle&amp;utm_medium=referral&amp;utm_campaign=menu" target="_blank" rel="noopener"><span class="menu-link">Reversi: Blackout</span><span class="menu-note">Turn the whole board black.</span></a>
+        <a class="menu-game" href="https://playonlinebattleship.com/?daily&amp;utm_source=flickle&amp;utm_medium=referral&amp;utm_campaign=menu" target="_blank" rel="noopener"><span class="menu-link">Sea Battle: Supply Raid</span><span class="menu-note">Find and sink the hidden supply ships.</span></a>
         <h3 class="menu-heading">Account</h3>
         <p id="auth-status-text" class="menu-note">Checking account status...</p>
         <button id="auth-signin-btn" class="menu-link" type="button">Sign In</button>
