@@ -17331,7 +17331,8 @@ function resolveApiBaseOrigin(explicitBase) {
         Math.round((today.getTime() - archiveStartDate.getTime()) / 86400000)
       );
       trackAnalyticsEvent("archive_opened", getAnalyticsBaseParams({
-        source,
+        // not "source": Analytics reads that name as where the visit came from
+        opened_from: source,
       }));
       const dateKeys = [];
       for (let i = 1; i <= archiveSpanDays; i += 1) {
@@ -17395,7 +17396,7 @@ function resolveApiBaseOrigin(explicitBase) {
       });
 
       trackAnalyticsEvent("archive_progress_loaded", getAnalyticsBaseParams({
-        source,
+        opened_from: source,
         status: progressLoadStatus,
         signed_in: authState.user && authState.user.id ? "yes" : "no",
         days_shown: dateKeys.length,
@@ -17497,7 +17498,7 @@ function resolveApiBaseOrigin(explicitBase) {
               ? "completed"
               : "unplayed";
           trackAnalyticsEvent("archive_date_selected", getAnalyticsBaseParams({
-            source,
+            opened_from: source,
             selection_state: selectionState,
             days_ago: Number(button.getAttribute("data-archive-days-ago") || 0),
             archive_days_ago_bucket: getArchiveDaysAgoBucket(Number(button.getAttribute("data-archive-days-ago") || 0))
